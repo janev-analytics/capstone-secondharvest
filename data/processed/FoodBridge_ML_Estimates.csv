@@ -1,0 +1,913 @@
+organization_id,organization_name,province,org_group,users_served_source,target_users_served,estimated_users_served,estimate_confidence
+ORG000986,Aurora College,NT,Education,Original estimate,80.0,82.0,Standard
+ORG000987,Aurora College – Thebacha Campus,NT,Education,Original estimate,80.0,73.0,Standard
+ORG001012,Food Rescue Yellowknife,NT,Food bank / food recovery,Original estimate,80.0,1288.0,Standard
+ORG000026,Yellowknife Food Bank,NT,Food bank / food recovery,Original estimate,16319.0,1288.0,Standard
+ORG001372,INUVIK FOOD BANK,NT,Food bank / food recovery,Randomized,48.0,1288.0,Standard
+ORG001794,ARCTIC INDIGENOUS WELLNESS FOUNDATION,NT,Registered charity,Randomized,102.0,77.0,Lower - organization type not in training data
+ORG007771,Alexis Arrowmaker School,NT,Education,Randomized,90.0,73.0,Standard
+ORG007359,Angik School,NT,Education,Randomized,68.0,78.0,Standard
+ORG007333,Aurora College - Aurora Campus,NT,Education,Randomized,56.0,73.0,Standard
+ORG007346,Aurora College - Yellowknife Campus,NT,Education,Randomized,80.0,254.0,Standard
+ORG001528,Avens - A Community for Seniors,NT,Registered charity,Randomized,82.0,119.0,Lower - organization type not in training data
+ORG002058,BISHOP DENIS CROTEAU DEVELOPMENT FOUNDATION,NT,Registered charity,Randomized,40.0,77.0,Lower - organization type not in training data
+ORG001998,CALVARY COMMUNITY CHURCH,NT,Registered charity,Randomized,59.0,119.0,Lower - organization type not in training data
+ORG002046,CENTRAL ARCTIC BAPTIST CHURCH,NT,Registered charity,Randomized,18.0,72.0,Lower - organization type not in training data
+ORG007489,Charles Tetcho School,NT,Education,Randomized,129.0,120.0,Standard
+ORG007502,Charles Yohin School,NT,Education,Randomized,8.0,73.0,Standard
+ORG007619,Chief Albert Wright School,NT,Education,Randomized,62.0,120.0,Standard
+ORG007783,Chief Jimmy Bruneau School,NT,Education,Randomized,10.0,120.0,Standard
+ORG000025,Food Bank Society of the Yukon / Whitehorse Food Bank,YT,Food bank / food recovery,Original estimate,1393.0,1303.0,Standard
+ORG000997,Yukon College / Yukon University,YT,Education,Original estimate,80.0,109.0,Standard
+ORG000981,Yukon University,YT,Education,Original estimate,80.0,115.0,Standard
+ORG000982,Douglas College,BC,Education,Original estimate,80.0,98.0,Standard
+ORG008005,'Na Aksa Gyilak'yoo,BC,Education,Randomized,7.0,615.0,Standard
+ORG008015,100 Mile House Elementary,BC,Education,Randomized,40.0,98.0,Standard
+ORG007838,Kimberley,BC,Education,Randomized,57.0,196.0,Standard
+ORG008025,100 Mile StrongStart Centre,BC,Education,Randomized,10701.0,615.0,Standard
+ORG000024,Greater Vancouver Food Bank,BC,Food bank / food recovery,Original estimate,10600.0,3805.0,Standard
+ORG000023,Food Banks BC,BC,Food bank / food recovery,Original estimate,7684.0,3805.0,Standard
+ORG001011,Quest Food Exchange,BC,Food bank / food recovery,Original estimate,455.0,1134.0,Standard
+ORG009815,Kinetic Energy Health and Wellness Centre,BC,Health care,Randomized,63.0,59.0,Standard
+ORG009897,Kitimat Hospital & Health Centre,BC,Health care,Randomized,43.0,353.0,Standard
+ORG009789,Kimbelee Place,BC,Health care,Randomized,14409.0,353.0,Standard
+ORG000937,Royal Columbian Hospital,BC,Health care,Original estimate,80.0,353.0,Standard
+ORG000033,Qqs (Eyes) Projects Society Food Bank,BC,Food bank / food recovery,Original estimate,2982.0,3805.0,Standard
+ORG004618,ONE HUNDRED MILE HOUSE FOOD BANK SOCIETY,BC,Food bank / food recovery,Randomized,24.0,1902.0,Standard
+ORG003428,Lake Cowichan Food Bank Society,BC,Food bank / food recovery,Randomized,33.0,3805.0,Standard
+ORG002635,SUMMERLAND FOOD BANK & RESOURCE CENTRE SOCIETY,BC,Food bank / food recovery,Randomized,40.0,3805.0,Standard
+ORG005098,Chilliwack Youth Health Centre Society,BC,Registered charity,Randomized,91.0,196.0,Lower - organization type not in training data
+ORG005148,Community Dental Access Centre (North Okanagan) Society,BC,Registered charity,Randomized,18.0,188.0,Lower - organization type not in training data
+ORG007253,Emotions Health and Wellness Society of British Columbia,BC,Registered charity,Randomized,75.0,188.0,Lower - organization type not in training data
+ORG006918,Cure International Canada,BC,Registered charity,Randomized,126.0,188.0,Lower - organization type not in training data
+ORG005078,Cranbrook Kimberley Hospice Society,BC,Registered charity,Randomized,7610.0,590.0,Lower - organization type not in training data
+ORG002580,NELSON & DISTRICT HOSPICE SOCIETY,BC,Registered charity,Randomized,24.0,94.0,Lower - organization type not in training data
+ORG003998,100 Mile District Hospice Palliative Care Society,BC,Registered charity,Randomized,70.0,188.0,Lower - organization type not in training data
+ORG006258,KIDDIES KORNER PRESCHOOL SOCIETY,BC,Registered charity,Randomized,83.0,98.0,Lower - organization type not in training data
+ORG003158,EDGEWOOD COMMUNITY INTERNET SOCIETY,BC,Registered charity,Randomized,23.0,94.0,Lower - organization type not in training data
+ORG004758,Coast Mountain College,BC,Registered charity,Randomized,47.0,188.0,Lower - organization type not in training data
+ORG002470,DUNBAR MEMORIAL PRESCHOOL,BC,Registered charity,Randomized,126.0,307.0,Lower - organization type not in training data
+ORG002317,ACORN DAY CARE SOCIETY,BC,Registered charity,Randomized,80.0,188.0,Lower - organization type not in training data
+ORG004858,SUNSHINE COAST HOSPICE SOCIETY,BC,Registered charity,Randomized,16.0,294.0,Lower - organization type not in training data
+ORG005608,SUNSHINE COAST ASSOCIATION FOR COMMUNITY LIVING,BC,Registered charity,Randomized,80.0,188.0,Lower - organization type not in training data
+ORG005838,Chase Community Services Society,BC,Registered charity,Randomized,24.0,94.0,Lower - organization type not in training data
+ORG005708,AUXILIARY TO FRASER CANYON HOSPITAL & FRASER HOPE LODGE,BC,Registered charity,Randomized,154.0,590.0,Lower - organization type not in training data
+ORG002329,B.C. Association of Pregnancy Outreach Programs,BC,Registered charity,Randomized,14.0,94.0,Lower - organization type not in training data
+ORG007109,CEDAR Outreach Society of British Columbia,BC,Registered charity,Randomized,71.0,294.0,Lower - organization type not in training data
+ORG006708,Buddy Check for Jesse Society,BC,Registered charity,Randomized,36.0,94.0,Lower - organization type not in training data
+ORG005178,BRITISH COLUMBIA PROFESSIONAL FIREFIGHTERS BURN FUND,BC,Registered charity,Randomized,4419.0,590.0,Lower - organization type not in training data
+ORG004148,Farrow Family Foundation,BC,Registered charity,Randomized,20.0,94.0,Lower - organization type not in training data
+ORG006828,BC FAMILY CHILD CARE ASSOCIATION,BC,Registered charity,Randomized,80.0,196.0,Lower - organization type not in training data
+ORG006798,MAIWA FOUNDATION,BC,Registered charity,Randomized,15.0,294.0,Lower - organization type not in training data
+ORG002591,CHILLIWACK SEARCH AND RESCUE SOCIETY,BC,Registered charity,Randomized,126.0,188.0,Lower - organization type not in training data
+ORG005528,Balcony Art Society,BC,Registered charity,Randomized,61.0,188.0,Lower - organization type not in training data
+ORG004668,Chamber Musicians of Kamloops Society,BC,Registered charity,Randomized,17.0,590.0,Lower - organization type not in training data
+ORG005088,THE VICTORIA GILBERT AND SULLIVAN SOCIETY,BC,Registered charity,Randomized,185.0,188.0,Lower - organization type not in training data
+ORG006638,The Lou Williamson Scholarship Fund,BC,Registered charity,Randomized,283.0,94.0,Lower - organization type not in training data
+ORG005928,Cloudscape Comics Society,BC,Registered charity,Randomized,1943.0,294.0,Lower - organization type not in training data
+ORG003608,ASSOCIATION DES FRANCOPHONES DES KOOTENAYS OUEST,BC,Registered charity,Randomized,80.0,188.0,Lower - organization type not in training data
+ORG004738,Urban Horse Project Society,BC,Registered charity,Randomized,25.0,188.0,Lower - organization type not in training data
+ORG004228,ARCHAEOLOGICAL SOCIETY OF BRITISH COLUMBIA,BC,Registered charity,Randomized,10.0,94.0,Lower - organization type not in training data
+ORG003398,Women's Studies Online Charitable Foundation,BC,Registered charity,Randomized,30.0,294.0,Lower - organization type not in training data
+ORG002353,MEALS ON WHEELS SOCIETY OF WILLIAMS LAKE,BC,Registered charity,Randomized,31.0,309.0,Lower - organization type not in training data
+ORG006148,Kiwanis Care Society (1979) of New Westminster,BC,Registered charity,Randomized,27.0,590.0,Lower - organization type not in training data
+ORG003848,CHILLIWACK SENIOR PEER COUNSELLORS,BC,Registered charity,Randomized,14.0,294.0,Lower - organization type not in training data
+ORG004438,Roundtable Educational Society,BC,Registered charity,Randomized,42.0,196.0,Lower - organization type not in training data
+ORG004848,INSTITUTE FOR RELIGION AND CULTURE,BC,Registered charity,Randomized,101.0,94.0,Lower - organization type not in training data
+ORG001837,TRUST UNDER THE WILL OF DONALD S MCPHEE FORESTRY SCHOLARSHIP FUND,BC,Registered charity,Randomized,389.0,188.0,Lower - organization type not in training data
+ORG006348,Vancouver Aboriginal Community Policing Centre Society,BC,Registered charity,Randomized,86.0,188.0,Lower - organization type not in training data
+ORG006728,MAINLAND BC MILITARY FAMILY RESOURCE CENTRE SOCIETY,BC,Registered charity,Randomized,28.0,94.0,Lower - organization type not in training data
+ORG006288,The Tamitik Status of Women Association,BC,Registered charity,Randomized,115.0,188.0,Lower - organization type not in training data
+ORG005578,COMOX VALLEY LAND TRUST,BC,Registered charity,Randomized,889.0,294.0,Lower - organization type not in training data
+ORG003458,BURNABY CHILDREN'S CENTRES SOCIETY,BC,Registered charity,Randomized,30.0,98.0,Lower - organization type not in training data
+ORG001406,Olive Branch Revival Foundation,BC,Registered charity,Randomized,36.0,294.0,Lower - organization type not in training data
+ORG004128,Penticton and Area Access Society,BC,Registered charity,Randomized,17.0,94.0,Lower - organization type not in training data
+ORG004948,B.C. ASSOCIATION OF FAMILY RESOURCE PROGRAMS,BC,Registered charity,Randomized,80.0,590.0,Lower - organization type not in training data
+ORG006178,ABBOTSFORD RAVINE PARK SALMON ENHANCEMENT SOCIETY,BC,Registered charity,Randomized,1163.0,294.0,Lower - organization type not in training data
+ORG006468,GRASSLANDS CONSERVATION COUNCIL OF BRITISH COLUMBIA,BC,Registered charity,Randomized,170.0,188.0,Lower - organization type not in training data
+ORG001289,A Forever Home Cat Rescue Society,BC,Registered charity,Randomized,54.0,94.0,Lower - organization type not in training data
+ORG006968,The Association for the Protection of Fur-bearing Animals,BC,Registered charity,Randomized,5236.0,590.0,Lower - organization type not in training data
+ORG003218,INCREASED ANIMAL CARE AND COMMUNITY EMPOWERED SAFETY SOCIETY,BC,Registered charity,Randomized,10.0,294.0,Lower - organization type not in training data
+ORG006678,Four Paws Food Bank Foundation,BC,Registered charity,Randomized,7.0,98.0,Lower - organization type not in training data
+ORG002113,Fort Gallery,BC,Registered charity,Randomized,92.0,188.0,Lower - organization type not in training data
+ORG001969,Polka Dot Dragon Arts Society,BC,Registered charity,Randomized,118.0,188.0,Lower - organization type not in training data
+ORG004778,KASLO CONCERT SOCIETY,BC,Registered charity,Randomized,20.0,294.0,Lower - organization type not in training data
+ORG003548,PRINCE GEORGE FOLKFEST SOCIETY,BC,Registered charity,Randomized,28.0,188.0,Lower - organization type not in training data
+ORG003078,AROKIS CENTRE OF MUSIC SOCIETY,BC,Registered charity,Randomized,56.0,188.0,Lower - organization type not in training data
+ORG001601,ADVENTURE FREEDOM FOUNDATION,BC,Registered charity,Randomized,367.0,188.0,Lower - organization type not in training data
+ORG003508,Harbour of Hope Refugee Assistance Society,BC,Registered charity,Randomized,85.0,188.0,Lower - organization type not in training data
+ORG003668,Feed Enderby And District Food Bank Society,BC,Food bank / food recovery,Randomized,53.0,3805.0,Standard
+ORG007136,TALITHA KOUM SOCIETY,BC,Registered charity,Randomized,121.0,94.0,Lower - organization type not in training data
+ORG001393,SHAHADA A SOCIETY FOR UNITING CHILDREN WITH PARENTS,BC,Registered charity,Randomized,5.0,98.0,Lower - organization type not in training data
+ORG005348,Alberni Valley Assisted Living Society,BC,Registered charity,Randomized,80.0,188.0,Lower - organization type not in training data
+ORG004018,ABRAHAM'S LODGE AND CARE SOCIETY,BC,Registered charity,Randomized,147.0,188.0,Lower - organization type not in training data
+ORG006168,UCLUELET AQUARIUM SOCIETY,BC,Registered charity,Randomized,38.0,188.0,Lower - organization type not in training data
+ORG003888,MICHIF HISTORICAL AND CULTURAL PRESERVATION SOCIETY,BC,Registered charity,Randomized,36.0,188.0,Lower - organization type not in training data
+ORG002377,CASTLEGAR FRIENDS OF PARKS & TRAILS SOCIETY (2001),BC,Registered charity,Randomized,70.0,590.0,Lower - organization type not in training data
+ORG002828,Mill Bay/Malahat Historical Society,BC,Registered charity,Randomized,80.0,188.0,Lower - organization type not in training data
+ORG003568,FEDERATION OF MOUNTAIN CLUBS OF BRITISH COLUMBIA,BC,Registered charity,Randomized,22.0,294.0,Lower - organization type not in training data
+ORG001562,LOBELCO COMMUNITY CLUB,BC,Registered charity,Randomized,96.0,94.0,Lower - organization type not in training data
+ORG002536,CLAYBURN VILLAGE COMMUNITY SOCIETY,BC,Registered charity,Randomized,27.0,94.0,Lower - organization type not in training data
+ORG007163,BRITISH COLUMBIA FOREST MUSEUM,BC,Registered charity,Randomized,30.0,188.0,Lower - organization type not in training data
+ORG004288,BC ASSOCIATION OF COMMUNITY RESPONSE NETWORKS,BC,Registered charity,Randomized,33.0,188.0,Lower - organization type not in training data
+ORG007091,AL-KAWTHAR FOUNDATION,BC,Registered charity,Randomized,14.0,188.0,Lower - organization type not in training data
+ORG003288,NEW LIFE MINISTRIES,BC,Registered charity,Randomized,38.0,590.0,Lower - organization type not in training data
+ORG001921,BRITISH COLUMBIA BAPTIST CONFERENCE,BC,Registered charity,Randomized,361.0,590.0,Lower - organization type not in training data
+ORG002938,Central Heights Church,BC,Registered charity,Randomized,109.0,188.0,Lower - organization type not in training data
+ORG003008,ARYA SAMAJ EDUCATIONAL & CULTURAL SOCIETY OF BRITISH COLUMBIA,BC,Registered charity,Randomized,4.0,98.0,Lower - organization type not in training data
+ORG002988,Centre for Jewish Excellence Society,BC,Registered charity,Randomized,12.0,294.0,Lower - organization type not in training data
+ORG004108,SPIRITUAL ASSEMBLY OF THE BAHA'IS OF OAK BAY,BC,Registered charity,Randomized,18.0,94.0,Lower - organization type not in training data
+ORG001717,CEU DU VANCOUVER SANTO DAIME RELIGIOUS SOCIETY,BC,Registered charity,Randomized,30.0,188.0,Lower - organization type not in training data
+ORG001419,SRI GANESH TEMPLE SOCIETY OF BRITISH COLUMBIA,BC,Registered charity,Randomized,16.0,294.0,Lower - organization type not in training data
+ORG003118,GURDWARA SINGH SABHA SOCIETY OF VICTORIA,BC,Registered charity,Randomized,17.0,590.0,Lower - organization type not in training data
+ORG001849,Friends Of The Society Of Servants Of God,BC,Registered charity,Randomized,7610.0,590.0,Lower - organization type not in training data
+ORG001328,PALPUNG PHENDE KUNKYAB FOUNDATION,BC,Registered charity,Randomized,68.0,188.0,Lower - organization type not in training data
+ORG007217,BRIDGE TO LIFE SOCIETY,BC,Registered charity,Randomized,140.0,294.0,Lower - organization type not in training data
+ORG005808,AGAPE INTERNATIONAL MINISTRY CANADA,BC,Registered charity,Randomized,13.0,94.0,Lower - organization type not in training data
+ORG000684,'Ksan House Society - 'Ksan Residence and Shelter (KRS),BC,Shelter / housing,Original estimate,26.0,32.0,Standard
+ORG000022,Calgary Food Bank,AB,Food bank / food recovery,Original estimate,16528.0,17317.0,Standard
+ORG000021,Edmonton's Food Bank,AB,Food bank / food recovery,Original estimate,17940.0,17317.0,Standard
+ORG001033,Foothills Medical Centre,AB,Health care,Original estimate,1802.0,1309.0,Standard
+ORG000958,MacEwan University,AB,Education,Original estimate,1218.0,1647.0,Standard
+ORG000959,Mount Royal University,AB,Education,Original estimate,1832.0,869.0,Standard
+ORG000935,Red Deer Regional Hospital Centre,AB,Health care,Original estimate,80.0,91.0,Standard
+ORG000936,Stollery Children's Hospital,AB,Health care,Original estimate,1062.0,1205.0,Standard
+ORG000960,University of Alberta,AB,Education,Original estimate,1050.0,912.0,Standard
+ORG000020,Food Banks Alberta,AB,Food bank / food recovery,Original estimate,15771.0,17317.0,Standard
+ORG001392,BEAVERLODGE CHRISTMAS HAMPER & FOOD BANK,AB,Food bank / food recovery,Randomized,80.0,17317.0,Standard
+ORG003887,BOW VALLEY FOOD BANK SOCIETY,AB,Food bank / food recovery,Randomized,22.0,9145.0,Standard
+ORG002447,EDSON FOOD BANK SOCIETY,AB,Food bank / food recovery,Randomized,38.0,9145.0,Standard
+ORG002412,Hythe and District Food Bank Society,AB,Food bank / food recovery,Randomized,4.0,17317.0,Standard
+ORG003617,The Chestermere Regional Food Bank Foundation,AB,Food bank / food recovery,Randomized,22.0,17317.0,Standard
+ORG003837,VAUXHALL & AREA FOOD BANK SOCIETY,AB,Food bank / food recovery,Randomized,7.0,9145.0,Standard
+ORG003207,ALBERTA CANCER FOUNDATION,AB,Registered charity,Randomized,2.0,550.0,Lower - organization type not in training data
+ORG006507,ALBERTA COMPUTERS FOR SCHOOLS ASSOCIATION,AB,Registered charity,Randomized,30.0,869.0,Lower - organization type not in training data
+ORG001896,ALBERTA ELKS FOUNDATION,AB,Registered charity,Randomized,22.0,118.0,Lower - organization type not in training data
+ORG005527,ALBERTA MUSEUMS ASSOCIATION,AB,Registered charity,Randomized,39.0,1789.0,Lower - organization type not in training data
+ORG005947,ALBERTA SEVENTH STEP SOCIETY,AB,Registered charity,Randomized,86.0,118.0,Lower - organization type not in training data
+ORG005567,ALBERTA SOCIETY FOR PROMOTION OF SEXUAL HEALTH,AB,Registered charity,Randomized,3.0,550.0,Lower - organization type not in training data
+ORG001600,ALBERTA SOCIETY FOR THE VISUALLY IMPAIRED EDMONTON DISTRICT,AB,Registered charity,Randomized,7577.0,944.0,Lower - organization type not in training data
+ORG006757,ALBERTA SPORTS HALL OF FAME AND MUSEUM SOCIETY,AB,Registered charity,Randomized,79.0,118.0,Lower - organization type not in training data
+ORG003547,ALZHEIMER SOCIETY OF CALGARY,AB,Registered charity,Randomized,46.0,944.0,Lower - organization type not in training data
+ORG005157,ARCHES (AIDS Outreach Community Harm Reduction Education Support Society),AB,Registered charity,Randomized,90.0,506.0,Lower - organization type not in training data
+ORG006847,ASSOCIATION FOR ACTION ON SMOKING AND HEALTH (A.A.S.H.),AB,Registered charity,Randomized,78.0,944.0,Lower - organization type not in training data
+ORG006637,AUTISM SOCIETY ALBERTA,AB,Registered charity,Randomized,80.0,118.0,Lower - organization type not in training data
+ORG006447,AVENTA TREATMENT FOUNDATION FOR WOMEN,AB,Registered charity,Randomized,105.0,944.0,Lower - organization type not in training data
+ORG006527,Aboriginal Friendship Centre of Calgary,AB,Registered charity,Randomized,74.0,944.0,Lower - organization type not in training data
+ORG008988,Aboriginal Head Start - St. Francis Site,AB,Education,Randomized,3.0,109.0,Standard
+ORG007934,Academy of Learning,AB,Education,Randomized,382.0,869.0,Standard
+ORG005087,Action Coalition on Human Trafficking Alberta Association,AB,Registered charity,Randomized,29.0,944.0,Lower - organization type not in training data
+ORG002268,Action Dignity Society,AB,Registered charity,Randomized,22.0,550.0,Lower - organization type not in training data
+ORG007279,Affinity Mentorship Foundation (AMF),AB,Registered charity,Randomized,121.0,944.0,Lower - organization type not in training data
+ORG008259,Agape Early Childhood Services,AB,Education,Randomized,3.0,506.0,Standard
+ORG004777,Ahmed Abbas Foundation,AB,Registered charity,Randomized,9.0,118.0,Lower - organization type not in training data
+ORG007470,Airdrie Francophone School,AB,Education,Randomized,24.0,869.0,Standard
+ORG008736,Airdrie Learning Connection,AB,Education,Randomized,4.0,109.0,Standard
+ORG004707,Al-Furqan Learning Centre,AB,Registered charity,Randomized,44.0,944.0,Lower - organization type not in training data
+ORG009801,Alberta Children's Hospital,AB,Health care,Randomized,80.0,1205.0,Standard
+ORG009519,Alberta Chung Wah School,AB,Education,Randomized,30.0,506.0,Standard
+ORG008034,Alberta Distance Learning Centre,AB,Education,Randomized,45.0,109.0,Standard
+ORG006897,Alberta Health Services,AB,Registered charity,Randomized,28.0,1789.0,Lower - organization type not in training data
+ORG010028,Alberta Hospital Edmonton,AB,Health care,Randomized,53.0,423.0,Standard
+ORG009654,Alberta Learning - Self Registrations,AB,Education,Randomized,24.0,869.0,Standard
+ORG006977,Alberta Pituitary Patient Society,AB,Registered charity,Randomized,18.0,944.0,Lower - organization type not in training data
+ORG001992,Alberta Symphony Orchestra Society,AB,Registered charity,Randomized,52.0,118.0,Lower - organization type not in training data
+ORG004867,Alex Schaap Charity to Educate and Nurture Development  Society,AB,Registered charity,Randomized,54.0,550.0,Lower - organization type not in training data
+ORG002656,All Saints Anglican Church of Calgary,AB,Registered charity,Randomized,68.0,550.0,Lower - organization type not in training data
+ORG008835,Alpine Children's Centre,AB,Education,Randomized,64.0,506.0,Standard
+ORG008907,Amiskwaciy Academy,AB,Education,Randomized,5.0,869.0,Standard
+ORG009555,Archbishop Joseph MacNeil,AB,Education,Randomized,45.0,109.0,Standard
+ORG008574,Argyll Home School Centre,AB,Education,Randomized,71.0,506.0,Standard
+ORG008169,Arrowwood School,AB,Education,Randomized,97.0,506.0,Standard
+ORG008466,Ascension of Our Lord,AB,Education,Randomized,16.0,869.0,Standard
+ORG008313,Aspire Special Needs Resource Centre,AB,Education,Randomized,294.0,869.0,Standard
+ORG006967,Association des Juristes d'expression Francaise de l'Alberta,AB,Registered charity,Randomized,14655.0,1789.0,Lower - organization type not in training data
+ORG010339,Athabasca Healthcare Centre,AB,Health care,Randomized,59.0,423.0,Standard
+ORG009447,August Departmental Exam,AB,Education,Randomized,12.0,109.0,Standard
+ORG005397,BEEHIVE SUPPORT SERVICES ASSOCIATION,AB,Registered charity,Randomized,195.0,550.0,Lower - organization type not in training data
+ORG003147,BEN CALF ROBE SOCIETY,AB,Registered charity,Randomized,8.0,118.0,Lower - organization type not in training data
+ORG007171,BIG BROTHERS BIG SISTERS SOCIETY OF CALGARY AND AREA (FORMERLY AUNTS AND UNCLES AT LARGE),AB,Registered charity,Randomized,57.0,550.0,Lower - organization type not in training data
+ORG007108,BISSELL CENTRE,AB,Registered charity,Randomized,37.0,944.0,Lower - organization type not in training data
+ORG004847,BOW RIVER BASIN COUNCIL SOCIETY,AB,Registered charity,Randomized,26.0,118.0,Lower - organization type not in training data
+ORG007007,BRIDGES FAMILY PROGRAMS ASSOCIATION OF SOUTHEASTERN ALBERTA,AB,Registered charity,Randomized,80.0,118.0,Lower - organization type not in training data
+ORG010609,Barrhead Healthcare Centre,AB,Health care,Randomized,19.0,423.0,Standard
+ORG010880,Bassano Health Centre,AB,Health care,Randomized,15.0,91.0,Standard
+ORG009042,Battalion Park School,AB,Education,Randomized,249.0,506.0,Standard
+ORG008448,Battle River Online,AB,Education,Randomized,45.0,506.0,Standard
+ORG009591,Bearspaw School,AB,Education,Randomized,56.0,506.0,Standard
+ORG010968,Beaverlodge Municipal Hospital,AB,Health care,Randomized,12.0,423.0,Standard
+ORG011048,Bentley Care Centre,AB,Health care,Randomized,70.0,1309.0,Standard
+ORG009123,Bentley Colony School,AB,Education,Randomized,17940.0,1647.0,Standard
+ORG005997,Berkeley's Place Foundation,AB,Registered charity,Randomized,41.0,944.0,Lower - organization type not in training data
+ORG005187,Bernadette N. Swan Social Care Foundation,AB,Registered charity,Randomized,26.0,118.0,Lower - organization type not in training data
+ORG009528,Beyond Walls Outreach School,AB,Education,Randomized,20.0,506.0,Standard
+ORG006207,Big Hearts Charitable Foundation,AB,Registered charity,Randomized,22.0,550.0,Lower - organization type not in training data
+ORG009105,Bishop O'Byrne High School,AB,Education,Randomized,166.0,109.0,Standard
+ORG008799,Blessed Sacrament Outreach School,AB,Education,Randomized,44.0,109.0,Standard
+ORG009429,Blue Ridge Colony School,AB,Education,Randomized,32.0,506.0,Standard
+ORG009609,Bluegrass Colony School,AB,Education,Randomized,63.0,109.0,Standard
+ORG008844,Bonavista Children's Centre,AB,Education,Randomized,25.0,109.0,Standard
+ORG008853,Bow Valley High School,AB,Education,Randomized,45.0,506.0,Standard
+ORG003387,Bread of Abundant Life (Canada),AB,Registered charity,Randomized,42.0,550.0,Lower - organization type not in training data
+ORG009681,Breaking Point Colony School,AB,Education,Randomized,80.0,869.0,Standard
+ORG001691,Bridlewood School Fundraising Society,AB,Registered charity,Randomized,75.0,506.0,Lower - organization type not in training data
+ORG008044,Britannia Children's Center,AB,Education,Randomized,4.0,109.0,Standard
+ORG008619,Burman University,AB,Education,Randomized,78.0,506.0,Standard
+ORG001860,CALGARY & DISTRICT FOSTER PARENTS ASSOCIATION,AB,Registered charity,Randomized,288.0,118.0,Lower - organization type not in training data
+ORG002877,CALGARY BETH TZEDEC CONGREGATION SOCIETY,AB,Registered charity,Randomized,13.0,550.0,Lower - organization type not in training data
+ORG002256,CALGARY CHAMBER OF VOLUNTARY ORGANIZATIONS,AB,Registered charity,Randomized,80.0,118.0,Lower - organization type not in training data
+ORG006547,CALGARY CHINESE CULTURAL CENTRE ASSOCIATION,AB,Registered charity,Randomized,15771.0,1789.0,Lower - organization type not in training data
+ORG000017,Food Banks of Saskatchewan,SK,Food bank / food recovery,Original estimate,8306.0,5548.0,Standard
+ORG000019,Regina Foodbank,SK,Food bank / food recovery,Original estimate,1125.0,5548.0,Standard
+ORG000996,Saskatchewan Polytechnic – Saskatoon Campus,SK,Education,Original estimate,294.0,224.0,Standard
+ORG000018,Saskatoon Food Bank & Learning Centre,SK,Food bank / food recovery,Original estimate,14409.0,5548.0,Standard
+ORG000980,University of Saskatchewan,SK,Education,Original estimate,385.0,369.0,Standard
+ORG006456,PRINCE ALBERT FOOD BANK CORP.,SK,Food bank / food recovery,Randomized,45.0,5548.0,Standard
+ORG009799,9th Avenue North Medical Clinic,SK,Health care,Randomized,154.0,486.0,Standard
+ORG002302,REGINA & DISTRICT FOOD BANK INC.,SK,Food bank / food recovery,Randomized,23.0,2810.0,Standard
+ORG006476,SASKATOON FOOD BANK INCORPORATED,SK,Food bank / food recovery,Randomized,45.0,2810.0,Standard
+ORG001611,Foam Lake & Area Foodbank Incorporated,SK,Food bank / food recovery,Randomized,123.0,2810.0,Standard
+ORG005706,LSC Food Bank Corporation,SK,Food bank / food recovery,Randomized,120.0,5548.0,Standard
+ORG001507,WYNYARD & DISTRICT FOOD BANK INC.,SK,Food bank / food recovery,Randomized,18.0,2810.0,Standard
+ORG003226,ASSOCIATION DES PARENTS FRANSASKOIS INC.,SK,Registered charity,Randomized,397.0,224.0,Lower - organization type not in training data
+ORG002489,AUTISM RESOURCE CENTRE INC.,SK,Registered charity,Randomized,76.0,103.0,Lower - organization type not in training data
+ORG007494,Abbey Hutterite School,SK,Education,Randomized,57.0,352.0,Standard
+ORG009812,Al Ritchie Heritage Community Health Centre,SK,Health care,Randomized,25.0,165.0,Standard
+ORG009779,Albert E. Peacock Collegiate,SK,Education,Randomized,18.0,224.0,Standard
+ORG009825,Albert and Parliament Primary Health Care Centre,SK,Health care,Randomized,7577.0,486.0,Standard
+ORG009837,Alcohol and Drug Services - Saul Cohen Centre,SK,Health care,Randomized,83.0,165.0,Standard
+ORG009849,All Nations' Healing Hospital,SK,Health care,Randomized,2591.0,486.0,Standard
+ORG003436,Amakon Women Empowerment Inc.,SK,Registered charity,Randomized,46.0,695.0,Lower - organization type not in training data
+ORG008474,Annaheim School,SK,Education,Randomized,5.0,103.0,Standard
+ORG009194,Arborfield School,SK,Education,Randomized,38.0,224.0,Standard
+ORG008483,Archerwill School,SK,Education,Randomized,90.0,103.0,Standard
+ORG009872,Arcola Health Centre,SK,Health care,Randomized,14409.0,486.0,Standard
+ORG009883,Assiniboia Union Hospital,SK,Health care,Randomized,889.0,486.0,Standard
+ORG009894,Autism Centre,SK,Health care,Randomized,44.0,259.0,Standard
+ORG005276,Autism Services of Saskatoon Inc.,SK,Registered charity,Randomized,26.0,224.0,Lower - organization type not in training data
+ORG009158,Avery Outreach School,SK,Education,Randomized,7308.0,352.0,Standard
+ORG009905,Avon Medical Clinic,SK,Health care,Randomized,23.0,75.0,Standard
+ORG006406,BRIDGE MINISTRY INTERNATIONAL INC.,SK,Registered charity,Randomized,166.0,224.0,Lower - organization type not in training data
+ORG002665,BRIGHT BEGINNINGS EARLY CHILDHOOD CENTRE CO-OPERATIVE,SK,Registered charity,Randomized,109.0,224.0,Lower - organization type not in training data
+ORG009916,Balcarres Integrated Care Centre,SK,Health care,Randomized,44.0,165.0,Standard
+ORG005206,Bandit Ranch Rehab,SK,Registered charity,Randomized,138.0,224.0,Lower - organization type not in training data
+ORG008915,Battleford Central Elementary,SK,Education,Randomized,24.0,352.0,Standard
+ORG009927,Battlefords District Care Centre,SK,Health care,Randomized,382.0,165.0,Standard
+ORG009938,Battlefords Union Hospital,SK,Health care,Randomized,55.0,165.0,Standard
+ORG008213,Bear Stream School,SK,Education,Randomized,71.0,352.0,Standard
+ORG000016,Harvest Manitoba,MB,Food bank / food recovery,Original estimate,15957.0,10157.0,Standard
+ORG000983,Red River College Polytechnic,MB,Education,Original estimate,129.0,472.0,Standard
+ORG000940,St. Boniface Hospital,MB,Health care,Original estimate,554.0,261.0,Standard
+ORG000965,University of Manitoba,MB,Education,Original estimate,749.0,495.0,Standard
+ORG008387,'72 MEMORIAL HIGH SCHOOL,MB,Education,Randomized,9.0,301.0,Standard
+ORG002114,MINNEDOSA AND AREA FOOD BANK INC.,MB,Food bank / food recovery,Randomized,41.0,10157.0,Standard
+ORG002859,TEULON AND DISTRICT FOOD BANK AND SERVICES INC,MB,Food bank / food recovery,Randomized,121.0,10157.0,Standard
+ORG001329,THE RIVERDALE HARVEST FOOD BANK INC.,MB,Food bank / food recovery,Randomized,56.0,10157.0,Standard
+ORG007316,?COLE CHRISTINE-LESP?RANCE,MB,Education,Randomized,26.0,472.0,Standard
+ORG007329,?COLE COMMUNAUTAIRE AUR?LE-LEMOINE,MB,Education,Randomized,16.0,472.0,Standard
+ORG007342,?COLE COMMUNAUTAIRE GILBERT-ROSSET,MB,Education,Randomized,138.0,301.0,Standard
+ORG007355,?COLE COMMUNAUTAIRE LA VOIE DU NORD,MB,Education,Randomized,33.0,301.0,Standard
+ORG007368,?COLE COMMUNAUTAIRE R?AL-B?RARD,MB,Education,Randomized,147.0,472.0,Standard
+ORG007381,?COLE COMMUNAUTAIRE SAINT-GEORGES,MB,Education,Randomized,10.0,108.0,Standard
+ORG007394,?COLE JOURS DE PLAINE,MB,Education,Randomized,15.0,108.0,Standard
+ORG007407,?COLE LACERTE,MB,Education,Randomized,110.0,301.0,Standard
+ORG007420,?COLE LAGIMODI?RE,MB,Education,Randomized,59.0,301.0,Standard
+ORG007433,?COLE NO?L-RITCHOT,MB,Education,Randomized,148.0,301.0,Standard
+ORG007446,?COLE POINTE-DES-CH?NES,MB,Education,Randomized,8679.0,472.0,Standard
+ORG007459,?COLE PR?CIEUX-SANG,MB,Education,Randomized,22.0,472.0,Standard
+ORG007472,?COLE R?GIONALE NOTRE-DAME,MB,Education,Randomized,30.0,301.0,Standard
+ORG007485,?COLE R?GIONALE SAINT-JEAN-BAPTISTE,MB,Education,Randomized,25.0,301.0,Standard
+ORG007498,?COLE SAINT-JOACHIM,MB,Education,Randomized,38.0,472.0,Standard
+ORG007511,?COLE SAINT-LAZARE,MB,Education,Randomized,116.0,301.0,Standard
+ORG007524,?COLE SAINTE-AGATHE,MB,Education,Randomized,8679.0,933.0,Standard
+ORG007537,?COLE TACH?,MB,Education,Randomized,12.0,301.0,Standard
+ORG007550,?COLE/COLL. R?G. GABRIELLE-ROY,MB,Education,Randomized,54.0,301.0,Standard
+ORG001706,A & O: Support Services for Older Adults Inc.,MB,Registered charity,Randomized,79.0,1049.0,Lower - organization type not in training data
+ORG008396,ABBALAK THUNDERSWIFT MEMORIAL SCHOOL,MB,Education,Randomized,24.0,301.0,Standard
+ORG003109,ABORIGINAL HEALTH AND WELLNESS CENTRE OF WINNIPEG INC.,MB,Registered charity,Randomized,124.0,339.0,Lower - organization type not in training data
+ORG003289,ABUNDANCE CANADA,MB,Registered charity,Randomized,132.0,122.0,Lower - organization type not in training data
+ORG009575,ACAD�MIE ISLAMIQUE DU MANITOBA,MB,Education,Randomized,70.0,472.0,Standard
+ORG001874,ACTION CENTRE DAY NURSERY INC,MB,Registered charity,Randomized,17.0,531.0,Lower - organization type not in training data
+ORG003119,ACWI HERITAGE CORP.,MB,Registered charity,Randomized,11.0,122.0,Lower - organization type not in training data
+ORG004629,ADVENTIST CARE FOUNDATION INC.,MB,Registered charity,Randomized,25.0,339.0,Lower - organization type not in training data
+ORG008016,ALEXANDER SCHOOL,MB,Education,Randomized,17.0,108.0,Standard
+ORG009584,ALHIJRA ISLAMIC SCHOOL,MB,Education,Randomized,26.0,301.0,Standard
+ORG006359,ALPHA HOUSE PROJECT INC,MB,Registered charity,Randomized,81.0,339.0,Lower - organization type not in training data
+ORG002658,ALTERED MINDS INC.,MB,Registered charity,Randomized,76.0,339.0,Lower - organization type not in training data
+ORG008405,AMOS OKEMOW MEMORIAL SCHOOL,MB,Education,Randomized,8.0,108.0,Standard
+ORG002482,ANDREWS STREET FAMILY CENTRE  INC.,MB,Registered charity,Randomized,12672.0,1049.0,Lower - organization type not in training data
+ORG008414,ANICINABE COMMUNITY SCHOOL,MB,Education,Randomized,39.0,108.0,Standard
+ORG008315,ARBORG COLLEGIATE,MB,Education,Randomized,40.0,301.0,Standard
+ORG008324,ARBORG EARLY/MIDDLE YEARS SCHOOL,MB,Education,Randomized,94.0,108.0,Standard
+ORG007029,ARTS ACCESSABILITY NETWORK MANITOBA INC.,MB,Registered charity,Randomized,30.0,339.0,Lower - organization type not in training data
+ORG004239,ASSINIBOINE CASTLE DAYCARE CO-OP INC,MB,Registered charity,Randomized,29.0,472.0,Lower - organization type not in training data
+ORG002126,ASSOCIATION FOR COMMUNITY LIVING - FLIN FLON BRANCH INC.,MB,Registered charity,Randomized,23.0,339.0,Lower - organization type not in training data
+ORG006289,ASSOCIATION FOR COMMUNITY LIVING - STEINBACH BRANCH INC.,MB,Registered charity,Randomized,20.0,122.0,Lower - organization type not in training data
+ORG006319,ASSOCIATION FOR COMMUNITY LIVING-MANITOBA INC/ASSOCIATION POUR L'INTEGRATION COMMUN1TAIRE MANITOBA INC,MB,Registered charity,Randomized,60.0,531.0,Lower - organization type not in training data
+ORG002889,ASSOCIATION FOR COMMUNITY LIVING-SWAN RIVER BRANCH INC.,MB,Registered charity,Randomized,288.0,531.0,Lower - organization type not in training data
+ORG005759,ASSOCIATION OF MANITOBA MUSEUMS (1972) INC./ ASSOCIATION DES MUSEES DU MANITOBA (1972) INC.,MB,Registered charity,Randomized,49.0,339.0,Lower - organization type not in training data
+ORG009593,AUSTIN CHRISTIAN ACADEMY,MB,Education,Randomized,53.0,472.0,Standard
+ORG003129,AUXILIARY OF DEER LODGE CENTRE,MB,Registered charity,Randomized,49.0,531.0,Lower - organization type not in training data
+ORG006699,Aboriginal Disabled Self Help Group (A.D.S.H.G.) Inc.,MB,Registered charity,Randomized,61.0,339.0,Lower - organization type not in training data
+ORG005859,Abri Marguerite Inc.,MB,Registered charity,Randomized,177.0,122.0,Lower - organization type not in training data
+ORG005669,Access St. James Inc.,MB,Registered charity,Randomized,68.0,122.0,Lower - organization type not in training data
+ORG005329,Acorn Family Place Inc.,MB,Registered charity,Randomized,81.0,339.0,Lower - organization type not in training data
+ORG009829,Altona Community Memorial Health Centre,MB,Health care,Randomized,16528.0,767.0,Standard
+ORG009841,Arborg and Districts Health Centre,MB,Health care,Randomized,89.0,409.0,Standard
+ORG004419,Awasisak Meskanow Greenway Inc.,MB,Registered charity,Randomized,80.0,122.0,Lower - organization type not in training data
+ORG009602,BALMORAL HALL SCHOOL,MB,Education,Randomized,804.0,472.0,Standard
+ORG005839,BANNATYNE SCHOOL PARENT COUNCIL,MB,Registered charity,Randomized,10701.0,933.0,Lower - organization type not in training data
+ORG004559,BAPTIST GENERAL CONFERENCE - CENTRAL CANADA INC.,MB,Registered charity,Randomized,30.0,122.0,Lower - organization type not in training data
+ORG008954,BARROWS JUNCTION SCHOOL,MB,Education,Randomized,107.0,301.0,Standard
+ORG005889,BBB Education Foundation of Manitoba Inc.,MB,Registered charity,Randomized,1050.0,933.0,Lower - organization type not in training data
+ORG006389,BEAUMONT DAY CARE INC,MB,Registered charity,Randomized,4.0,531.0,Lower - organization type not in training data
+ORG009611,BEAUTIFUL SAVIOR LUTHERAN SCHOOL,MB,Education,Randomized,80.0,472.0,Standard
+ORG008963,BERENS RIVER SCHOOL,MB,Education,Randomized,9.0,108.0,Standard
+ORG008026,BETTY GIBSON SCHOOL,MB,Education,Randomized,165.0,301.0,Standard
+ORG001934,BIBLE FOR CHILDREN  INC.,MB,Registered charity,Randomized,142.0,472.0,Lower - organization type not in training data
+ORG004439,BIG BROTHERS BIG SISTERS OF WINNIPEG INC.,MB,Registered charity,Randomized,50.0,531.0,Lower - organization type not in training data
+ORG008972,BLACK RIVER ANISHINABE SCHOOL,MB,Education,Randomized,26.0,108.0,Standard
+ORG000028,Qajuqturvik Community Food Centre,NU,Community / social services,Original estimate,8254.0,5992.0,Standard
+ORG001464,ARCTIC CHILDREN AND YOUTH FOUNDATION/FONDATION DES ENFANTS ET DES JEUNES DE L'ARCTIQUE,NU,Registered charity,Randomized,210.0,98.0,Lower - organization type not in training data
+ORG001503,Alianait Entertainment Group,NU,Registered charity,Randomized,148.0,111.0,Lower - organization type not in training data
+ORG001295,Annaumakkaijiit Community Foundation,NU,Registered charity,Randomized,94.0,374.0,Lower - organization type not in training data
+ORG001347,CAMBRIDGE BAY CHILDCARE SOCIETY,NU,Registered charity,Randomized,61.0,571.0,Lower - organization type not in training data
+ORG009795,Cambridge Bay Health Centre (Kitikmeot Regional Health Centre),NU,Health care,Randomized,17.0,288.0,Standard
+ORG001620,Fiddles North / Violons Nord,NU,Registered charity,Randomized,33.0,642.0,Lower - organization type not in training data
+ORG001672,IQALUIT PENTECOSTAL CHURCH,NU,Registered charity,Randomized,29.0,642.0,Lower - organization type not in training data
+ORG001438,ISAKSIMAGIT INUUSIRMI KATUJJIQATIGIIT EMBRACE LIFE COUNCIL,NU,Registered charity,Randomized,28.0,374.0,Lower - organization type not in training data
+ORG001581,Iqaluit Christian Fellowship,NU,Registered charity,Randomized,80.0,642.0,Lower - organization type not in training data
+ORG001516,Iqaluit Humane Society 2007,NU,Registered charity,Randomized,69.0,1283.0,Lower - organization type not in training data
+ORG001451,Iqaluit congregation of Jehovah's Witnesses  Iqaluit  Nunavut,NU,Registered charity,Randomized,194.0,1283.0,Lower - organization type not in training data
+ORG001425,KITIKMEOT HERITAGE SOCIETY,NU,Registered charity,Randomized,27.0,374.0,Lower - organization type not in training data
+ORG001490,NUNAVUT KAMATSIAQTUT HELP LINE,NU,Registered charity,Randomized,26.0,111.0,Lower - organization type not in training data
+ORG000029,Niqinik Nuatsivik Nunavut Food Bank,NU,Food bank / food recovery,Original estimate,10701.0,9168.0,Standard
+ORG001568,Northern Lighthouse Ministries,NU,Registered charity,Randomized,97.0,1283.0,Lower - organization type not in training data
+ORG001412,Nunatta Sunakkutaangit Society,NU,Registered charity,Randomized,153.0,642.0,Lower - organization type not in training data
+ORG001308,One Plane Away Donations,NU,Registered charity,Randomized,31.0,111.0,Lower - organization type not in training data
+ORG001529,Qaujigiartiit Health Research Centre (AHRN-NU),NU,Registered charity,Randomized,36.0,374.0,Lower - organization type not in training data
+ORG009821,Qikiqtani General Hospital,NU,Health care,Randomized,16.0,494.0,Standard
+ORG009808,Rankin Inlet Health Centre,NU,Health care,Randomized,15.0,288.0,Standard
+ORG001685,THE NUNAVUT NATIONAL PARKS SCHOLARSHIP TRUST,NU,Registered charity,Randomized,16.0,642.0,Lower - organization type not in training data
+ORG001477,THE ROTARY CLUB OF IQALUIT CHARITABLE SOCIETY,NU,Registered charity,Randomized,24.0,642.0,Lower - organization type not in training data
+ORG000985,College of the North Atlantic – Ridge Road Campus,NL,Education,Original estimate,80.0,91.0,Standard
+ORG000001,Community Food Sharing Association,NL,Food bank / food recovery,Original estimate,14422.0,5317.0,Standard
+ORG000967,Memorial University of Newfoundland,NL,Education,Original estimate,123.0,95.0,Standard
+ORG007461,A. P. Low Primary,NL,Education,Randomized,83.0,215.0,Standard
+ORG008353,A. R. Scammell Academy,NL,Education,Randomized,18.0,137.0,Standard
+ORG005101,CAMPUS FOOD BANK,NL,Food bank / food recovery,Randomized,98.0,5317.0,Standard
+ORG007094,GANDER & AREA FOOD BANK (1991) INC.,NL,Food bank / food recovery,Randomized,94.0,5317.0,Standard
+ORG001513,BELL ISLAND COMMUNITY FOOD BANK CORP,NL,Food bank / food recovery,Randomized,336.0,5317.0,Standard
+ORG004161,CBS/PARADISE COMMUNITY FOOD BANK LIMITED,NL,Food bank / food recovery,Randomized,67.0,5317.0,Standard
+ORG003971,COMMUNITIES' FOOD BANK,NL,Food bank / food recovery,Randomized,12.0,5317.0,Standard
+ORG001682,Grand Falls-Windsor  Bishop's Falls Community Food Bank Inc.,NL,Food bank / food recovery,Randomized,28.0,2523.0,Standard
+ORG001409,Placentia Area Food Bank: Serving Communities from Ship Harbour to Branch,NL,Food bank / food recovery,Randomized,41.0,2523.0,Standard
+ORG004811,ATLANTIC MISSION SOCIETY THE PRESBYTERIAN CHURCH IN CANADA,NL,Registered charity,Randomized,28.0,136.0,Lower - organization type not in training data
+ORG002572,AUTISM SOCIETY OF NEWFOUNDLAND AND LABRADOR INC.,NL,Registered charity,Randomized,258.0,136.0,Lower - organization type not in training data
+ORG006021,AVALON ARENA ASSOCIATION,NL,Registered charity,Randomized,22.0,214.0,Lower - organization type not in training data
+ORG009730,Academy Canada - Corner Brook Campus,NL,Education,Randomized,14.0,91.0,Standard
+ORG009739,Academy Canada - St. John's campus,NL,Education,Randomized,19.0,91.0,Standard
+ORG009091,Acreman Elementary,NL,Education,Randomized,14.0,137.0,Standard
+ORG009001,Admiral Academy,NL,Education,Randomized,50.0,91.0,Standard
+ORG006061,Agriculture in the Classroom NL Inc.,NL,Registered charity,Randomized,77.0,90.0,Lower - organization type not in training data
+ORG009208,All Hallows Elementary,NL,Education,Randomized,15957.0,137.0,Standard
+ORG007908,All Saints All-Grade,NL,Education,Randomized,12.0,91.0,Standard
+ORG008911,Amalgamated Academy,NL,Education,Randomized,6.0,137.0,Standard
+ORG007448,Amos Comenius Memorial School,NL,Education,Randomized,2237.0,137.0,Standard
+ORG009703,Anchor Academy,NL,Education,Randomized,54.0,137.0,Standard
+ORG005591,Anchor Academy Inc.,NL,Registered charity,Randomized,170.0,90.0,Lower - organization type not in training data
+ORG008722,Anthony Paddon Elementary,NL,Education,Randomized,12.0,137.0,Standard
+ORG008920,Ascension Collegiate,NL,Education,Randomized,441.0,137.0,Standard
+ORG001912,Avalon Historical Aircraft Recovery Association Inc.,NL,Registered charity,Randomized,12.0,136.0,Lower - organization type not in training data
+ORG008272,Avoca Collegiate,NL,Education,Randomized,80.0,215.0,Standard
+ORG007591,B.L. Morrison,NL,Education,Randomized,34.0,137.0,Standard
+ORG009748,BAC Training Centre Inc.,NL,Education,Randomized,60.0,137.0,Standard
+ORG004561,BASILICA PARISH OF ST. JOHN THE BAPTIST,NL,Registered charity,Randomized,27.0,90.0,Lower - organization type not in training data
+ORG009818,BAY D'ESPOIR COMMUNITY HEALTH CENTRE,NL,Health care,Randomized,64.0,140.0,Standard
+ORG003681,BAY ST GEORGE SICK CHILDREN'S FOUNDATION INC.,NL,Registered charity,Randomized,12022.0,91.0,Lower - organization type not in training data
+ORG003881,BAY ST GEORGE SOCIETY FOR THE PREVENTION OF CRUELTY TO ANIMALS,NL,Registered charity,Randomized,123.0,136.0,Lower - organization type not in training data
+ORG004121,BEAGLE PAWS INC.,NL,Registered charity,Randomized,12.0,90.0,Lower - organization type not in training data
+ORG002284,BIG BROTHERS BIG SISTERS OF EASTERN NEWFOUNDLAND INC.,NL,Registered charity,Randomized,73.0,136.0,Lower - organization type not in training data
+ORG005311,BRIGHTER FUTURES COALITION OF ST. JOHN'S & DISTRICT INC.,NL,Registered charity,Randomized,56.0,214.0,Lower - organization type not in training data
+ORG006491,BRITANNIA PASTORAL CHARGE,NL,Registered charity,Randomized,3147.0,90.0,Lower - organization type not in training data
+ORG002344,BUCKMASTER'S CIRCLE COMMUNITY CENTER INC.,NL,Registered charity,Randomized,21.0,90.0,Lower - organization type not in training data
+ORG009217,Baccalieu Collegiate,NL,Education,Randomized,12.0,137.0,Standard
+ORG009805,Baie Verte Peninsula Health Centre,NL,Health care,Randomized,165.0,89.0,Standard
+ORG009082,Baltimore School Complex,NL,Education,Randomized,102.0,91.0,Standard
+ORG007604,Basque Memorial,NL,Education,Randomized,2982.0,91.0,Standard
+ORG006521,Bay of Islands Volunteer Search and Rescue,NL,Registered charity,Randomized,147.0,90.0,Lower - organization type not in training data
+ORG007578,Bayside Academy,NL,Education,Randomized,26.0,91.0,Standard
+ORG008173,Bayview Academy,NL,Education,Randomized,17940.0,455.0,Standard
+ORG009262,Beachy Cove Elementary,NL,Education,Randomized,36.0,91.0,Standard
+ORG009307,Beaconsfield Junior High,NL,Education,Randomized,120.0,91.0,Standard
+ORG008245,Belanger Memorial School,NL,Education,Randomized,18.0,137.0,Standard
+ORG009843,Bell Place Community Health Centre,NL,Health care,Randomized,53.0,89.0,Standard
+ORG009855,Belleoram Community Health Centre,NL,Health care,Randomized,97.0,281.0,Standard
+ORG009316,Bishop Abraham Elementary,NL,Education,Randomized,3524.0,215.0,Standard
+ORG009325,Bishop Feild Elementary,NL,Education,Randomized,54.0,91.0,Standard
+ORG000995,Dawson College,QC,Education,Original estimate,1521.0,699.0,Standard
+ORG009706,�cole Centre Mackay (Westmount),QC,Education,Randomized,115.0,593.0,Standard
+ORG009742,Acad�mie Marie-Claire,QC,Education,Randomized,7308.0,699.0,Standard
+ORG008752,?table,QC,Education,Randomized,27.0,297.0,Standard
+ORG009733,John F. Kennedy Business Centre,QC,Education,Randomized,16.0,297.0,Standard
+ORG007324,Jimmy Sandy Memorial School,QC,Education,Randomized,36.0,297.0,Standard
+ORG000008,Moisson Montréal,QC,Food bank / food recovery,Original estimate,7577.0,6846.0,Standard
+ORG000007,Food Banks of Quebec / Banques alimentaires du Québec,QC,Food bank / food recovery,Original estimate,3848.0,6846.0,Standard
+ORG010724,CENTRE DE SERVICES AMBULATOIRES EN SANT� MENTALE SAINT-CHARLES,QC,Health care,Randomized,294.0,593.0,Standard
+ORG010830,CENTRE DE SANT� ET DE SERVICES SOCIAUX DU HAUT-SAINT-MAURICE,QC,Health care,Randomized,20.0,593.0,Standard
+ORG009798,CENTRE D'H�BERGEMENT CHAMPLAIN RIVE-SUD,QC,Health care,Randomized,101.0,593.0,Standard
+ORG000954,Hôpital Maisonneuve-Rosemont,QC,Health care,Original estimate,2359.0,1098.0,Standard
+ORG006195,SERVICE D'INFORMATION ET INTERVENTION EN TOXICOMANIE  (UNITE DOMREMY D'ALMA),QC,Registered charity,Randomized,749.0,626.0,Lower - organization type not in training data
+ORG004615,Action Toxicomanie,QC,Registered charity,Randomized,21.0,531.0,Lower - organization type not in training data
+ORG004135,ASSOCIATION DES HYPOGLYCEMIQUES DU QUEBEC INC.,QC,Registered charity,Randomized,33.0,531.0,Lower - organization type not in training data
+ORG003815,Centre de pédiatrie sociale en communauté d'Argenteuil,QC,Registered charity,Randomized,42.0,266.0,Lower - organization type not in training data
+ORG006815,ASSOCIATION DE PARENTS PANDA MRC DES MOULINS,QC,Registered charity,Randomized,43.0,1220.0,Lower - organization type not in training data
+ORG004975,MAISON D'HEBERGEMENT R S S M,QC,Registered charity,Randomized,166.0,626.0,Lower - organization type not in training data
+ORG005885,L'ENVOLEE  EQUIPE DE BENEVOLES EN SOINS PALLIATIFS,QC,Registered charity,Randomized,90.0,266.0,Lower - organization type not in training data
+ORG002795,ASSOCIATION DU QUEBEC POUR ENFANTS AVEC PROBLEMES AUDITIFS (A Q E P A ) SAGUENAY (02 OUEST) INC,QC,Registered charity,Randomized,38.0,626.0,Lower - organization type not in training data
+ORG005115,CENTRE DE LA PETITE ENFANCE DU QUARTIER OUEST,QC,Registered charity,Randomized,1393.0,1220.0,Lower - organization type not in training data
+ORG003965,Association de l'action volontaire Appalaches,QC,Registered charity,Randomized,289.0,531.0,Lower - organization type not in training data
+ORG004435,ASSOCIATION DE LA FIBROMYALGIE MAURICIE/CENTRE-DU-QUEBEC,QC,Registered charity,Randomized,165.0,266.0,Lower - organization type not in training data
+ORG001571,Appartenance Drummond,QC,Registered charity,Randomized,330.0,266.0,Lower - organization type not in training data
+ORG004605,ALPHA HAUTE-YAMASKA INC,QC,Registered charity,Randomized,101.0,531.0,Lower - organization type not in training data
+ORG006175,LES PRODUCTIONS A TOUR DE ROLE INC.,QC,Registered charity,Randomized,80.0,531.0,Lower - organization type not in training data
+ORG002301,Fondation Charles Gagnon,QC,Registered charity,Randomized,37.0,531.0,Lower - organization type not in training data
+ORG001584,CAMP SCOUGUI,QC,Registered charity,Randomized,40.0,531.0,Lower - organization type not in training data
+ORG001941,CHEVALIER DES ONDES,QC,Registered charity,Randomized,117.0,1220.0,Lower - organization type not in training data
+ORG001977,FONDATION DES SKIEURS HANDICAPES DU QUEBEC/QUEBEC FOUNDATION FOR DISABLED SKIERS,QC,Registered charity,Randomized,118.0,266.0,Lower - organization type not in training data
+ORG006565,J'ai mon appart',QC,Registered charity,Randomized,56.0,1220.0,Lower - organization type not in training data
+ORG002955,INSTITUT DE RECHERCHE FONDAMENTALE ET CLINIQUE EN PSYCHO-ORIENTATION,QC,Registered charity,Randomized,8254.0,626.0,Lower - organization type not in training data
+ORG004215,Societé Québécoise d'ethnologie,QC,Registered charity,Randomized,13831.0,1220.0,Lower - organization type not in training data
+ORG001389,Maison Phoenix,QC,Registered charity,Randomized,78.0,531.0,Lower - organization type not in training data
+ORG006505,LES TOITS D'EMILE,QC,Registered charity,Randomized,53.0,1220.0,Lower - organization type not in training data
+ORG004485,ACCUEIL-SERENITE DE BELLECHASSE,QC,Registered charity,Randomized,42.0,531.0,Lower - organization type not in training data
+ORG003025,CLUB DE L'AGE D'OR DE LANORAIE INC.,QC,Registered charity,Randomized,26.0,626.0,Lower - organization type not in training data
+ORG003675,ASSOCIATION POUR LE DÉVELOPPEMENT DES AINÉS ET AINÉES À L'UQAR,QC,Registered charity,Randomized,30.0,531.0,Lower - organization type not in training data
+ORG002565,Regroupement des usagers du transport adapté de Châteauguay (RUTAC),QC,Registered charity,Randomized,30.0,626.0,Lower - organization type not in training data
+ORG001363,Centre d'Accueil Gouin Loisirs,QC,Registered charity,Randomized,61.0,266.0,Lower - organization type not in training data
+ORG001917,Fondation du Bureau des gouverneurs / Board of Governors Foundation,QC,Registered charity,Randomized,19.0,266.0,Lower - organization type not in training data
+ORG001532,'FONDATION DU CINQUIEME',QC,Registered charity,Randomized,98.0,626.0,Lower - organization type not in training data
+ORG003315,Fondation Cédrika Provencher,QC,Registered charity,Randomized,43.0,626.0,Lower - organization type not in training data
+ORG003845,L'élan  centre d'aide et de lutte contre les agressions à caractère sexuel.,QC,Registered charity,Randomized,12.0,626.0,Lower - organization type not in training data
+ORG005215,MAISON LE POINT COMMUN,QC,Registered charity,Randomized,46.0,531.0,Lower - organization type not in training data
+ORG006335,Fondation le Rucher,QC,Registered charity,Randomized,283.0,266.0,Lower - organization type not in training data
+ORG006725,CARREFOUR JEUNESSE EMPLOI DES MOULINS,QC,Registered charity,Randomized,22.0,531.0,Lower - organization type not in training data
+ORG004965,CARREFOUR JEUNESSE EMPLOI AHUNTSIC BORDEAUX CARTIERVILLE,QC,Registered charity,Randomized,138.0,531.0,Lower - organization type not in training data
+ORG005935,CARREFOUR POUR ELLE,QC,Registered charity,Randomized,36.0,626.0,Lower - organization type not in training data
+ORG003895,L'ALTERNATIVE OUTAOUAIS,QC,Registered charity,Randomized,19.0,626.0,Lower - organization type not in training data
+ORG006145,CENTRE DE LA PETITE ENFANCE (CPE) LE PETIT SENTIER,QC,Registered charity,Randomized,26.0,266.0,Lower - organization type not in training data
+ORG005895,CENTRAP INC.,QC,Registered charity,Randomized,49.0,1220.0,Lower - organization type not in training data
+ORG001761,ACTION TRAVAIL DES FEMMES DU QUEBEC INC.,QC,Registered charity,Randomized,24.0,266.0,Lower - organization type not in training data
+ORG002865,Conseil régional de l'environnement de Laval,QC,Registered charity,Randomized,5.0,531.0,Lower - organization type not in training data
+ORG001869,Refuge Animex,QC,Registered charity,Randomized,41.0,266.0,Lower - organization type not in training data
+ORG001558,THE PROVINCE OF QUEBEC SOCIETY FOR THE PROTECTION OF BIRDS  INC.,QC,Registered charity,Randomized,43.0,626.0,Lower - organization type not in training data
+ORG003665,Festival international de la littérature (FIL),QC,Registered charity,Randomized,45.0,1220.0,Lower - organization type not in training data
+ORG001713,Orchestre de Saint-Donat,QC,Registered charity,Randomized,79.0,1220.0,Lower - organization type not in training data
+ORG004405,FONDS EDUC'ALCOOL INC,QC,Registered charity,Randomized,83.0,531.0,Lower - organization type not in training data
+ORG003685,Initiative Locale St-Francois en Action,QC,Registered charity,Randomized,40.0,531.0,Lower - organization type not in training data
+ORG002253,Chefs à la rescousse,QC,Registered charity,Randomized,18.0,266.0,Lower - organization type not in training data
+ORG004375,CARREFOUR COMMUNAUTAIRE DE CHIBOUGAMAU,QC,Registered charity,Randomized,89.0,266.0,Lower - organization type not in training data
+ORG002543,ICI INTEGRATION COMMUNAUTAIRE DES IMMIGRANTS,QC,Registered charity,Randomized,5.0,266.0,Lower - organization type not in training data
+ORG001337,Ressortissants et Amis de Musema.,QC,Registered charity,Randomized,12.0,626.0,Lower - organization type not in training data
+ORG004735,BANQUE ALIMENTAIRE MEMPHREMAGOG INC.,QC,Food bank / food recovery,Randomized,40.0,6846.0,Standard
+ORG007142,MAISON D'HEBERGEMENT LA VOLTE-FACE,QC,Registered charity,Randomized,76.0,626.0,Lower - organization type not in training data
+ORG002642,AIDE INTERNATIONALE POUR L'ENFANCE / CHILDREN'S CARE INTERNATIONAL,QC,Registered charity,Randomized,75.0,699.0,Lower - organization type not in training data
+ORG002653,La villa des retraités,QC,Registered charity,Randomized,17.0,531.0,Lower - organization type not in training data
+ORG004695,ACCES TRAVAIL,QC,Registered charity,Randomized,45.0,531.0,Lower - organization type not in training data
+ORG002477,Centre plein air Mont-Sainte-Anne,QC,Registered charity,Randomized,249.0,531.0,Lower - organization type not in training data
+ORG001506,CORPORATION DU CENTRE D'ARCHIVES REGIONAL DE CHARLEVOIX,QC,Registered charity,Randomized,10.0,531.0,Lower - organization type not in training data
+ORG004225,ASSOCIATION DES CITOYENS AGES GRECO-CANADIENS DE MONTREAL,QC,Registered charity,Randomized,10.0,266.0,Lower - organization type not in training data
+ORG002805,Centre de solidarité Saint-Eugène,QC,Registered charity,Randomized,3.0,626.0,Lower - organization type not in training data
+ORG003475,SOCIÉTÉ DE GÉNÉALOGIE DE LONGUEUIL,QC,Registered charity,Randomized,13.0,266.0,Lower - organization type not in training data
+ORG002885,CENTRE REGIONAL DE SERVICES AUX BIBLIOTHEQUES PUBLIQUES DU SAGUENAY-LAC ST-JEAN,QC,Registered charity,Randomized,98.0,531.0,Lower - organization type not in training data
+ORG001725,Fondation du musée des pompiers du Québec (FMPQ) / Québec Fire Fighters Museum Foundation (QFMF),QC,Registered charity,Randomized,54.0,531.0,Lower - organization type not in training data
+ORG001519,Ardene Foundation Fondation Ardene,QC,Registered charity,Randomized,357.0,626.0,Lower - organization type not in training data
+ORG007079,AYLMER-EARDLEY PASTORAL CHARGE,QC,Registered charity,Randomized,185.0,626.0,Lower - organization type not in training data
+ORG002013,PARISH OF ST-ESPRIT- CFB ST-JEAN,QC,Registered charity,Randomized,283.0,626.0,Lower - organization type not in training data
+ORG003495,Ministère Évangile Vécu (MÉV) / Lived Gospel Ministries (LGM),QC,Registered charity,Randomized,24.0,266.0,Lower - organization type not in training data
+ORG004175,Communauté Mada Chabad,QC,Registered charity,Randomized,5.0,626.0,Lower - organization type not in training data
+ORG001809,ASSEMBLEE SPIRITUELLE DES BAHA'IS DE SHERBROOKE,QC,Registered charity,Randomized,80.0,1220.0,Lower - organization type not in training data
+ORG005825,CARREFOUR JEUNESSE-EMPLOI CHAUVEAU,QC,Registered charity,Randomized,10701.0,1220.0,Lower - organization type not in training data
+ORG004125,Association Tout à Toi / Societas Totus Tuus,QC,Registered charity,Randomized,7.0,266.0,Lower - organization type not in training data
+ORG001857,LES MISSIONNAIRES DE PONT-VIAU/THE MISSIONARIES OF PONT-VIAU,QC,Registered charity,Randomized,20.0,626.0,Lower - organization type not in training data
+ORG000994,Holland College,PE,Education,Original estimate,80.0,131.0,Standard
+ORG000976,University of Prince Edward Island,PE,Education,Original estimate,80.0,138.0,Standard
+ORG000002,P.E.I. Association of Food Banks,PE,Food bank / food recovery,Original estimate,5236.0,1949.0,Standard
+ORG010566,126 Douses Road,PE,Health care,Randomized,23.0,56.0,Standard
+ORG010576,16 Garfield Street,PE,Health care,Randomized,722.0,82.0,Standard
+ORG010615,165 John Yeo Drive,PE,Health care,Randomized,96.0,129.0,Standard
+ORG010678,205 Linden Avenue,PE,Health care,Randomized,27.0,129.0,Standard
+ORG002824,Kensington and Area Food Bank,PE,Food bank / food recovery,Randomized,82.0,4108.0,Standard
+ORG010526,6 Harmony Lane,PE,Health care,Randomized,283.0,129.0,Standard
+ORG006444,SOURIS FOOD BANK,PE,Food bank / food recovery,Randomized,19.0,4108.0,Standard
+ORG005164,THE SOUTHERN KINGS AND QUEENS FOOD BANK INC,PE,Food bank / food recovery,Randomized,703.0,4108.0,Standard
+ORG002324,Agriculture In The Classroom PEI Inc.,PE,Registered charity,Randomized,92.0,130.0,Lower - organization type not in training data
+ORG007375,Alberton Elementary School,PE,Education,Randomized,120.0,131.0,Standard
+ORG009797,Alberton Health Services,PE,Health care,Randomized,116.0,129.0,Standard
+ORG010732,Allan Shaw Building,PE,Health care,Randomized,75.0,129.0,Standard
+ORG007544,Amherst Cove Consolidated School,PE,Education,Randomized,70.0,206.0,Standard
+ORG010090,Andrews of Charlottetown,PE,Health care,Randomized,24.0,82.0,Standard
+ORG010101,Andrews of Park Hill,PE,Health care,Randomized,19.0,129.0,Standard
+ORG010123,Andrews of Park West,PE,Health care,Randomized,5.0,82.0,Standard
+ORG000968,Acadia University,NS,Education,Original estimate,80.0,206.0,Standard
+ORG000969,Dalhousie University,NS,Education,Original estimate,90.0,131.0,Standard
+ORG000003,Feed Nova Scotia,NS,Food bank / food recovery,Original estimate,7327.0,4852.0,Standard
+ORG000943,IWK Health Centre,NS,Health care,Original estimate,80.0,82.0,Standard
+ORG000988,Nova Scotia Community College – Ivany Campus,NS,Education,Original estimate,80.0,196.0,Standard
+ORG004312,ANNAPOLIS AREA FOOD BANK SOCIETY,NS,Food bank / food recovery,Randomized,15.0,4852.0,Standard
+ORG008174,A. G. Baillie Memorial School,NS,Education,Randomized,80.0,125.0,Standard
+ORG008732,A. J. Smeltzer Junior High School,NS,Education,Randomized,64.0,125.0,Standard
+ORG003352,BRIDGETOWN AND AREA FOOD BANK ASSOCIATION,NS,Food bank / food recovery,Randomized,24.0,4852.0,Standard
+ORG004542,HANTS NORTH COMMUNITY FOOD BANK,NS,Food bank / food recovery,Randomized,23.0,4852.0,Standard
+ORG002474,SHUMILACKE FOOD BANK SOCIETY,NS,Food bank / food recovery,Randomized,146.0,4852.0,Standard
+ORG005972,ST MARGARET'S BAY FOOD BANK,NS,Food bank / food recovery,Randomized,7577.0,4852.0,Standard
+ORG002852,ST MARY'S DISTRICT FOOD BANK,NS,Food bank / food recovery,Randomized,24.0,2302.0,Standard
+ORG001877,THE OPEN HAMPER FOOD BANK SOCIETY,NS,Food bank / food recovery,Randomized,17.0,2302.0,Standard
+ORG005772,UPPER ROOM FOOD BANK ASSOCIATION,NS,Food bank / food recovery,Randomized,61.0,4852.0,Standard
+ORG004172,ANNAPOLIS VALLEY-HANTS COMMUNITY ACTION PROGRAM FOR CHILDREN ASSOCIATION,NS,Registered charity,Randomized,105.0,196.0,Lower - organization type not in training data
+ORG006012,ASSOCIATION OF NOVA SCOTIA MUSEUMS,NS,Registered charity,Randomized,448.0,195.0,Lower - organization type not in training data
+ORG005422,ATLANTIC SCIENCE LINKS ASSOCIATION,NS,Registered charity,Randomized,63.0,195.0,Lower - organization type not in training data
+ORG005562,AVALON CENTRE SOCIETY,NS,Registered charity,Randomized,80.0,124.0,Lower - organization type not in training data
+ORG009793,Aberdeen Hospital - New Glasgow,NS,Health care,Randomized,4.0,128.0,Standard
+ORG008741,Admiral Westphal Elementary School,NS,Education,Randomized,24.0,125.0,Standard
+ORG008183,Advocate District School,NS,Education,Randomized,23.0,60.0,Standard
+ORG001514,Aerosan,NS,Registered charity,Randomized,30.0,195.0,Lower - organization type not in training data
+ORG005952,After The School Bell Food Program Organization,NS,Registered charity,Randomized,18.0,125.0,Lower - organization type not in training data
+ORG006082,Akoma Family Centre Incorporated,NS,Registered charity,Randomized,40.0,59.0,Lower - organization type not in training data
+ORG008750,Alderney Elementary School,NS,Education,Randomized,16.0,60.0,Standard
+ORG009819,All Saints Springhill Hospital,NS,Health care,Randomized,44.0,128.0,Standard
+ORG003432,Amherst & District Residential Services Society,NS,Registered charity,Randomized,164.0,59.0,Lower - organization type not in training data
+ORG008192,Amherst Regional High School,NS,Education,Randomized,4.0,125.0,Standard
+ORG009832,Annapolis Community Health Centre,NS,Health care,Randomized,91.0,39.0,Standard
+ORG007979,Antigonish Education Centre,NS,Education,Randomized,123.0,196.0,Standard
+ORG008759,Ash Lee Jefferson Elementary School,NS,Education,Randomized,18.0,125.0,Standard
+ORG006482,Association of Health Sciences Archives and Museums of Nova Scotia,NS,Registered charity,Randomized,77.0,59.0,Lower - organization type not in training data
+ORG008768,Astral Drive Elementary School,NS,Education,Randomized,36.0,125.0,Standard
+ORG008777,Astral Drive Junior High School,NS,Education,Randomized,19.0,196.0,Standard
+ORG008786,Atlantic Memorial-Terence Bay Elementary School,NS,Education,Randomized,34.0,125.0,Standard
+ORG005982,Atlantic Provinces Economic Council / Conseil Économique Des Provinces De L'Atlantique,NS,Registered charity,Randomized,34.0,124.0,Lower - organization type not in training data
+ORG008795,Atlantic View Elementary School,NS,Education,Randomized,31.0,60.0,Standard
+ORG008804,Auburn Drive High School,NS,Education,Randomized,7.0,196.0,Standard
+ORG001618,BREAST QUEST DRAGON BOAT SOCIETY,NS,Registered charity,Randomized,59.0,124.0,Lower - organization type not in training data
+ORG001475,BRIAN DICKIE SCHOLARSHIP FUND,NS,Registered charity,Randomized,32.0,124.0,Lower - organization type not in training data
+ORG007032,BRIDGES COUNSELLING CENTRE,NS,Registered charity,Randomized,138.0,195.0,Lower - organization type not in training data
+ORG007579,Baddeck Academy,NS,Education,Randomized,10.0,125.0,Standard
+ORG008813,Basinview Drive Community School,NS,Education,Randomized,61.0,60.0,Standard
+ORG007989,Bayview Education Centre,NS,Education,Randomized,47.0,125.0,Standard
+ORG008822,Beaver Bank-Kinsac Elementary School,NS,Education,Randomized,42.0,60.0,Standard
+ORG008831,Beaver Bank-Monarch Drive Elementary School,NS,Education,Randomized,41.0,125.0,Standard
+ORG008849,Bedford South School,NS,Education,Randomized,80.0,60.0,Standard
+ORG008840,Bedford and Forsyth Education Centres,NS,Education,Randomized,81.0,125.0,Standard
+ORG008858,Beechville Lakeside Timberlea Jr. Elementary School,NS,Education,Randomized,24.0,60.0,Standard
+ORG008867,Beechville Lakeside Timberlea Sr. Elementary School,NS,Education,Randomized,69.0,125.0,Standard
+ORG008876,Bell Park Academic Centre,NS,Education,Randomized,36.0,60.0,Standard
+ORG008201,Bible Hill Consolidated School,NS,Education,Randomized,137.0,415.0,Standard
+ORG008885,Bicentennial School,NS,Education,Randomized,9.0,60.0,Standard
+ORG002650,Big Brothers Big Sisters of Cape Breton,NS,Registered charity,Randomized,29.0,59.0,Lower - organization type not in training data
+ORG007592,Boularderie Elementary School,NS,Education,Randomized,38.0,125.0,Standard
+ORG007605,Bras d'Or Elementary School,NS,Education,Randomized,95.0,125.0,Standard
+ORG007618,Breton Education Centre,NS,Education,Randomized,13.0,60.0,Standard
+ORG008210,Brookfield Elementary School,NS,Education,Randomized,77.0,60.0,Standard
+ORG008894,Brookhouse Elementary School,NS,Education,Randomized,36.0,60.0,Standard
+ORG007631,Brookland Elementary School,NS,Education,Randomized,19.0,196.0,Standard
+ORG008903,Brookside Junior High School,NS,Education,Randomized,31.0,60.0,Standard
+ORG009912,Buchanan Memorial Community Health Centre,NS,Health care,Randomized,10600.0,257.0,Standard
+ORG002153,Building Futures Employment Society,NS,Registered charity,Randomized,79.0,59.0,Lower - organization type not in training data
+ORG008912,Burton Ettinger Elementary School,NS,Education,Randomized,77.0,60.0,Standard
+ORG007185,CANADIAN COAST GUARD AUXILIARY (MARITIMES) INC.,NS,Registered charity,Randomized,34.0,124.0,Lower - organization type not in training data
+ORG002345,CANADIAN MENTAL HEALTH ASSOCIATION NOVA SCOTIA DIVISION,NS,Registered charity,Randomized,40.0,412.0,Lower - organization type not in training data
+ORG007239,CAPE BRETON CENTRE FOR SEXUAL HEALTH,NS,Registered charity,Randomized,80.0,124.0,Lower - organization type not in training data
+ORG000004,Feed NB / Food Depot Alimentaire,NB,Food bank / food recovery,Original estimate,10679.0,13284.0,Standard
+ORG000984,New Brunswick Community College – Moncton Campus,NB,Education,Original estimate,117.0,98.0,Standard
+ORG000966,University of New Brunswick,NB,Education,Original estimate,80.0,103.0,Standard
+ORG005130,ABILITY NEW BRUNSWICK INC./CAPACITÉ NOUVEAU-BRUNSWICK INC.,NB,Registered charity,Randomized,21.0,462.0,Lower - organization type not in training data
+ORG006010,ABILITY TRANSIT INC.,NB,Registered charity,Randomized,12.0,462.0,Lower - organization type not in training data
+ORG007084,AIR CADET LEAGUE OF CANADA 101 MONCTON SQUADRON,NB,Registered charity,Randomized,19.0,931.0,Lower - organization type not in training data
+ORG002223,ALZHEIMER SOCIETY OF NEW BRUNSWICK INC./SOCIETE ALZHEIMER DE NOUVEAU BRUNSWICK INC.,NB,Registered charity,Randomized,22.0,269.0,Lower - organization type not in training data
+ORG004280,ATLANTIC COASTAL ACTION PROGRAM (ACAP) SAINT JOHN INC.,NB,Registered charity,Randomized,50.0,111.0,Lower - organization type not in training data
+ORG007744,Acad�mie Assomption,NB,Education,Randomized,13.0,239.0,Standard
+ORG007840,Acad�mie Notre-Dame,NB,Education,Randomized,78.0,239.0,Standard
+ORG000005,Action Ministries of Grand Manan,NB,Food bank / food recovery,Original estimate,12207.0,6605.0,Standard
+ORG000006,Albert County Action Committee Inc.,NB,Food bank / food recovery,Original estimate,8679.0,13284.0,Standard
+ORG009045,Andover Elementary School,NB,Education,Randomized,1099.0,239.0,Standard
+ORG009396,Apohaqui Elementary School,NB,Education,Randomized,23.0,98.0,Standard
+ORG008370,Arnold H. McLeod School,NB,Education,Randomized,124.0,239.0,Standard
+ORG009135,Assiniboine Avenue Elementary School,NB,Education,Randomized,51.0,98.0,Standard
+ORG004770,Association Maison Doucet Hennessy House Association Inc.,NB,Registered charity,Randomized,37.0,269.0,Lower - organization type not in training data
+ORG006670,Autism Connections Fredericton Inc.,NB,Registered charity,Randomized,41.0,111.0,Lower - organization type not in training data
+ORG007852,Aux quatre vents,NB,Education,Randomized,50.0,411.0,Standard
+ORG004040,Avenue B Harm Reduction Inc.,NB,Registered charity,Randomized,35.0,462.0,Lower - organization type not in training data
+ORG005930,BAYVIEW VILLAGE INC.,NB,Registered charity,Randomized,27.0,462.0,Lower - organization type not in training data
+ORG003710,BEAVER BURSARY FUND INC,NB,Registered charity,Randomized,60.0,111.0,Lower - organization type not in training data
+ORG009333,Back Bay Elementary School,NB,Education,Randomized,16.0,98.0,Standard
+ORG009270,Barnhill Memorial School,NB,Education,Randomized,52.0,411.0,Standard
+ORG009162,Bathurst High School,NB,Education,Randomized,76.0,98.0,Standard
+ORG008271,Bathurst Transition Center,NB,Education,Randomized,41.0,98.0,Standard
+ORG008631,Bayview School,NB,Education,Randomized,68.0,239.0,Standard
+ORG009279,Beaconsfield Middle School,NB,Education,Randomized,63.0,98.0,Standard
+ORG008946,Beaverbrook School,NB,Education,Randomized,37.0,98.0,Standard
+ORG005030,Bee Me Kidz Inc.,NB,Registered charity,Randomized,17.0,931.0,Lower - organization type not in training data
+ORG008424,Bernice MacNaughton High School,NB,Education,Randomized,104.0,239.0,Standard
+ORG008433,Bessborough School,NB,Education,Randomized,17940.0,828.0,Standard
+ORG001486,Bibliothèque Carrefour Beausoleil,NB,Registered charity,Randomized,35.0,111.0,Lower - organization type not in training data
+ORG008937,Birchmount School,NB,Education,Randomized,31.0,98.0,Standard
+ORG009360,Blacks Harbour School,NB,Education,Randomized,29.0,411.0,Standard
+ORG008748,Bliss Carman Middle School,NB,Education,Randomized,192.0,411.0,Standard
+ORG009252,Bonar Law Memorial School,NB,Education,Randomized,55.0,411.0,Standard
+ORG003580,Born to Read New Brunswick Inc.,NB,Registered charity,Randomized,283.0,111.0,Lower - organization type not in training data
+ORG000991,George Brown College – St. James Campus,ON,Education,Original estimate,445.0,668.0,Standard
+ORG000030,Sumac Community Food Centre,ON,Community / social services,Original estimate,12022.0,5449.0,Standard
+ORG000034,The Stop Community Food Centre,ON,Community / social services,Original estimate,,5449.0,Standard
+ORG000015,Flemingdon Health Centre,ON,Community / social services,Original estimate,7308.0,2708.0,Standard
+ORG000032,Haven on the Queensway,ON,Food bank / food recovery,Original estimate,4419.0,6543.0,Standard
+ORG008436,�IC Monseigneur-de-Charbonnel,ON,Education,Randomized,90.0,668.0,Standard
+ORG007296,Acad�mie Alexandre-Dumas,ON,Education,Randomized,75.0,268.0,Standard
+ORG001006,Chinese Gospel Church Scarborough,ON,Faith-based,Original estimate,2473.0,1052.0,Standard
+ORG001002,Gursikh Sabha Canada,ON,Faith-based,Original estimate,80.0,540.0,Standard
+ORG001008,Islamic Information & Dawah Centre,ON,Faith-based,Original estimate,2259.0,1052.0,Standard
+ORG000998,BAPS Shri Swaminarayan Mandir,ON,Faith-based,Original estimate,875.0,1052.0,Standard
+ORG000014,Parkdale Community Food Bank,ON,Food bank / food recovery,Original estimate,637.0,6543.0,Standard
+ORG000012,Daily Bread Food Bank,ON,Food bank / food recovery,Original estimate,13831.0,6543.0,Standard
+ORG000011,Feed Ontario,ON,Food bank / food recovery,Original estimate,7610.0,6543.0,Standard
+ORG001013,Second Harvest,ON,Food bank / food recovery,Original estimate,2901.0,6543.0,Standard
+ORG009809,2 Spirited People of the 1st Nations,ON,Health care,Randomized,30.0,699.0,Standard
+ORG010205,Alexandra Hospital,ON,Health care,Randomized,14.0,377.0,Standard
+ORG009796,147 Elder Street Inc.,ON,Health care,Randomized,26.0,699.0,Standard
+ORG000944,CHEO,ON,Health care,Original estimate,1159.0,699.0,Standard
+ORG001026,Toronto Public Library – Toronto Reference Library,ON,Other,Original estimate,1053.0,677.0,Standard
+ORG001686,BURKS FALLS AND DISTRICT FOOD BANK,ON,Food bank / food recovery,Randomized,18.0,6543.0,Standard
+ORG003993,Deafblind Community Services,ON,Registered charity,Randomized,261.0,599.0,Lower - organization type not in training data
+ORG005333,Niagara North Family Health Team,ON,Registered charity,Randomized,29.0,507.0,Lower - organization type not in training data
+ORG005713,Ornge,ON,Registered charity,Randomized,47.0,507.0,Lower - organization type not in training data
+ORG003523,HAMILTON HEALTH SCIENCES CORPORATION,ON,Registered charity,Randomized,24.0,507.0,Lower - organization type not in training data
+ORG006293,Elgin Residential Hospice,ON,Registered charity,Randomized,13.0,507.0,Lower - organization type not in training data
+ORG003293,Hospice Norwood,ON,Registered charity,Randomized,18.0,1166.0,Lower - organization type not in training data
+ORG006123,ALZHEIMER SOCIETY OF NIAGARA REGION,ON,Registered charity,Randomized,83.0,599.0,Lower - organization type not in training data
+ORG006053,SHKODAY ABINOJIIWAK OBIMIWEDOON,ON,Registered charity,Randomized,53.0,507.0,Lower - organization type not in training data
+ORG007285,WOMEN'S ENTERPRISE SKILLS TRAINING OF WINDSOR,ON,Registered charity,Randomized,129.0,240.0,Lower - organization type not in training data
+ORG007195,AUGUSTINE COLLEGE TRUST,ON,Registered charity,Randomized,49.0,507.0,Lower - organization type not in training data
+ORG006223,Mesorah Montessori School,ON,Registered charity,Randomized,39.0,1302.0,Lower - organization type not in training data
+ORG006573,Education 4 Change,ON,Registered charity,Randomized,146.0,1302.0,Lower - organization type not in training data
+ORG003893,HEALTH SCIENCES NORTH VOLUNTEER ASSOCIATION / ASSOCIATION DES BENEVOLES HORIZON SANTE-NORD,ON,Registered charity,Randomized,121.0,1166.0,Lower - organization type not in training data
+ORG004573,MIND-AID,ON,Registered charity,Randomized,27.0,599.0,Lower - organization type not in training data
+ORG001569,Aeromedical,ON,Registered charity,Randomized,294.0,599.0,Lower - organization type not in training data
+ORG005283,ALZHEIMER SOCIETY OF KENORA/RAINY RIVER DISTRICTS,ON,Registered charity,Randomized,38.0,599.0,Lower - organization type not in training data
+ORG005493,Ben and Lauren Kizemchuk Foundation,ON,Registered charity,Randomized,24.0,507.0,Lower - organization type not in training data
+ORG004903,CENTRE DE FORMATION POUR ADULTES FRANCOPHONES A TIMMINS,ON,Registered charity,Randomized,804.0,1166.0,Lower - organization type not in training data
+ORG005423,Opportunities United  Community Initiative,ON,Registered charity,Randomized,874.0,1166.0,Lower - organization type not in training data
+ORG004413,1834 Foundation,ON,Registered charity,Randomized,118.0,507.0,Lower - organization type not in training data
+ORG007096,A CAPPELLA SHOWCASE,ON,Registered charity,Randomized,36.0,507.0,Lower - organization type not in training data
+ORG005433,CORPUS DANCE PROJECTS,ON,Registered charity,Randomized,749.0,599.0,Lower - organization type not in training data
+ORG005783,Le Centre d'artistes Voix Visuelle,ON,Registered charity,Randomized,261.0,507.0,Lower - organization type not in training data
+ORG005923,AIR CADET LEAGUE OF CANADA NO. 5 CYCLONE SQUADRON,ON,Registered charity,Randomized,10.0,507.0,Lower - organization type not in training data
+ORG007132,Four Winds Teaching Lodge Centre,ON,Registered charity,Randomized,56.0,240.0,Lower - organization type not in training data
+ORG001296,EquineAbility Therapeutic Riding Centre,ON,Registered charity,Randomized,46.0,240.0,Lower - organization type not in training data
+ORG003723,Chronic Pain Centre of Excellence for Canadian Veterans,ON,Registered charity,Randomized,385.0,599.0,Lower - organization type not in training data
+ORG002833,Ridgetown and Area Adult Activity Centre,ON,Registered charity,Randomized,104.0,599.0,Lower - organization type not in training data
+ORG001783,Society for Learning in Retirement London,ON,Registered charity,Randomized,16.0,1166.0,Lower - organization type not in training data
+ORG004183,Beacon Bags,ON,Registered charity,Randomized,88.0,240.0,Lower - organization type not in training data
+ORG001987,CANADA CHINESE COMPUTER ASSOCIATION CHARITABLE FOUNDATION,ON,Registered charity,Randomized,104.0,507.0,Lower - organization type not in training data
+ORG002287,CANADIAN COMMUNICATIONS FOUNDATION-FONDATION DES COMMUNICATIONS CANADIENNES,ON,Registered charity,Randomized,123.0,240.0,Lower - organization type not in training data
+ORG005513,THE BYTOWN GUNNERS ORDER,ON,Registered charity,Randomized,18.0,240.0,Lower - organization type not in training data
+ORG002873,Masonichip Foundation of Ontario,ON,Registered charity,Randomized,138.0,507.0,Lower - organization type not in training data
+ORG007276,Building Blocks for Child Care: The Canadian Development Agency for Early Learning and Child Care Services Inc.,ON,Registered charity,Randomized,107.0,668.0,Lower - organization type not in training data
+ORG002563,CEE Centre for Young Black Professionals,ON,Registered charity,Randomized,23.0,599.0,Lower - organization type not in training data
+ORG002618,Dundas Youth Chaplaincy,ON,Registered charity,Randomized,16.0,268.0,Lower - organization type not in training data
+ORG003053,MUSKOKA VICTIM SERVICES,ON,Registered charity,Randomized,32.0,507.0,Lower - organization type not in training data
+ORG001361,Refugee Career Jumpstart Project,ON,Registered charity,Randomized,4.0,1166.0,Lower - organization type not in training data
+ORG005573,VICTIM SERVICES ELGIN,ON,Registered charity,Randomized,64.0,599.0,Lower - organization type not in training data
+ORG002772,25 (TORONTO) MEDICAL COMPANY UNIT FUND,ON,Registered charity,Randomized,61.0,240.0,Lower - organization type not in training data
+ORG001517,Deep Blue Cleanup - Nettoyage Grand Bleu,ON,Registered charity,Randomized,258.0,599.0,Lower - organization type not in training data
+ORG006583,Adopt Me Cat Rescue,ON,Registered charity,Randomized,80.0,599.0,Lower - organization type not in training data
+ORG001747,The Cats of Paint Lake,ON,Registered charity,Randomized,168.0,507.0,Lower - organization type not in training data
+ORG006823,Marie's Cat Rescue Inc.,ON,Registered charity,Randomized,41.0,1166.0,Lower - organization type not in training data
+ORG007258,BRUSH WITH ART INC,ON,Registered charity,Randomized,10.0,507.0,Lower - organization type not in training data
+ORG002750,Art Takes Action for Charity,ON,Registered charity,Randomized,45.0,1166.0,Lower - organization type not in training data
+ORG005263,BURLINGTON NEW MILLENNIUM ORCHESTRA,ON,Registered charity,Randomized,8.0,599.0,Lower - organization type not in training data
+ORG005873,Govfest,ON,Registered charity,Randomized,23.0,507.0,Lower - organization type not in training data
+ORG005663,CANADIAN PARENTS FOR FRENCH,ON,Registered charity,Randomized,52.0,240.0,Lower - organization type not in training data
+ORG002215,BREAKING AWAY - SUPPORTING INDEPENDENCE FOR ADULTS WITH A DEVELOPMENTAL DISABILITY,ON,Registered charity,Randomized,62.0,599.0,Lower - organization type not in training data
+ORG004623,CENTRE FRANCOPHONE DU GRAND TORONTO,ON,Registered charity,Randomized,67.0,599.0,Lower - organization type not in training data
+ORG002640,ViaCASA,ON,Registered charity,Randomized,44.0,599.0,Lower - organization type not in training data
+ORG005803,BANQUE ALIMENTAIRE BONS VOISINS/GOOD NEIGHBOURS FOOD BANK (GNFB),ON,Food bank / food recovery,Randomized,29.0,6543.0,Standard
+ORG002651,ALAMELU CHILDREN'S HOMES (CANADA),ON,Registered charity,Randomized,27.0,668.0,Lower - organization type not in training data
+ORG007150,PHYSICALLY HANDICAPPED ADULTS' REHABILITATION ASSOCIATION - WESTWINDS HEIGHTS,ON,Registered charity,Randomized,81.0,1166.0,Lower - organization type not in training data
+ORG003543,2 Kids With Love Global Education Inc.,ON,Registered charity,Randomized,39.0,567.0,Lower - organization type not in training data
+ORG003253,THE 1ST HUSSARS CAVALRY FUND,ON,Registered charity,Randomized,76.0,240.0,Lower - organization type not in training data
+ORG003763,Canadian Clay and Glass Gallery,ON,Registered charity,Randomized,13.0,599.0,Lower - organization type not in training data
+ORG003713,National Children's Botanical Garden of Canada / Jardin botanique national du Canada pour enfants,ON,Registered charity,Randomized,24.0,567.0,Lower - organization type not in training data
+ORG004773,GUELPH/WELLINGTON SENIORS ASSOCIATION,ON,Registered charity,Randomized,15.0,599.0,Lower - organization type not in training data
+ORG004983,Barb Cemetery,ON,Registered charity,Randomized,26.0,507.0,Lower - organization type not in training data
+ORG004133,FRANKLIN HORNER COMMUNITY CENTRE OF ETOBICOKE,ON,Registered charity,Randomized,50.0,507.0,Lower - organization type not in training data
+ORG003133,GUELPH HISTORICAL SOCIETY,ON,Registered charity,Randomized,59.0,240.0,Lower - organization type not in training data
+ORG002311,FRIENDS OF FULFORD PLACE ASSOCIATION,ON,Registered charity,Randomized,34.0,599.0,Lower - organization type not in training data
+ORG006163,Alzheimer Society Niagara Foundation,ON,Registered charity,Randomized,39.0,240.0,Lower - organization type not in training data
+ORG002167,BARBER-COLLINS SECURITY SERVICES LTD. 'EMPLOYEES CHARITY TRUST',ON,Registered charity,Randomized,19.0,599.0,Lower - organization type not in training data
+ORG006353,THE WRITERS' UNION OF CANADA,ON,Registered charity,Randomized,79.0,507.0,Lower - organization type not in training data
+ORG005153,LUTHERAN CHURCH EXTENSION FUND - CANADA,ON,Registered charity,Randomized,11.0,507.0,Lower - organization type not in training data
+ORG004973,THISTLETOWN BAPTIST CHURCH,ON,Registered charity,Randomized,22.0,599.0,Lower - organization type not in training data
+ORG003673,Grace Christian Church  Ottawa,ON,Registered charity,Randomized,188.0,1166.0,Lower - organization type not in training data
+ORG002359,BBF: Build the Bridge Fellowship,ON,Registered charity,Randomized,43.0,507.0,Lower - organization type not in training data
+ORG003533,Canadian Development and Aid Fund,ON,Registered charity,Randomized,47.0,599.0,Lower - organization type not in training data
+ORG007231,CONGREGATION IYR HA-MELECH,ON,Registered charity,Randomized,121.0,599.0,Lower - organization type not in training data
+ORG001903,SPIRITUAL ASSEMBLY OF THE BAHA'IS OF KINGSTON,ON,Registered charity,Randomized,4.0,1166.0,Lower - organization type not in training data
+ORG002335,POTALA TIBETAN BUDDHIST MEDITATION CENTRE (THUNDER BAY),ON,Registered charity,Randomized,5.0,1166.0,Lower - organization type not in training data
+ORG004343,JAI DURGA HINDU SOCIETY SCARBOROUGH,ON,Registered charity,Randomized,9.0,599.0,Lower - organization type not in training data
+ORG007060,SIKH HERITAGE CENTRE,ON,Registered charity,Randomized,16.0,240.0,Lower - organization type not in training data
+ORG001439,George Street Galt Gospel Trust,ON,Registered charity,Randomized,37.0,507.0,Lower - organization type not in training data
+ORG002119,Alsalam Community Development Association,ON,Registered charity,Randomized,13.0,1166.0,Lower - organization type not in training data
+ORG002083,Doris Beuree Estate,ON,Registered charity,Randomized,22.0,599.0,Lower - organization type not in training data
+ORG005743,CANADIAN CENTRE FOR CHRISTIAN CHARITIES,ON,Registered charity,Randomized,8.0,507.0,Lower - organization type not in training data
+ORG001426,GJ BRYSON EST.-RESIDUAL TRUST FOR MAINTENANCE  UPKEEP & GENERAL ASSISTANCE OF ST. ANDREWS PRESBYTERIAN CHURCH,ON,Registered charity,Randomized,14.0,507.0,Lower - organization type not in training data
+ORG001027,Toronto Catholic District School Board,ON,Education,Original estimate,2386.0,567.0,Standard
+ORG000241,360 Kids - Connections Emergency Housing,ON,Shelter / housing,Original estimate,40.0,62.0,Standard
+ORG000240,360 Kids - Transitional Housing,ON,Shelter / housing,Original estimate,31.0,62.0,Standard
+ORG001023,WoodGreen Community Services,ON,Community / social services,Original estimate,768.0,2708.0,Standard
+ORG000970,McMaster University,ON,Education,Original estimate,441.0,701.0,Standard
+ORG000992,Humber Polytechnic – North Campus,ON,Education,Original estimate,2320.0,1302.0,Standard
+ORG008445,�IC M�re-Teresa,ON,Education,Randomized,96.0,668.0,Standard
+ORG007785,Acad�mie de la Moraine,ON,Education,Randomized,33.0,268.0,Standard
+ORG001007,St. Andrew Kim Catholic Church,ON,Faith-based,Original estimate,915.0,1052.0,Standard
+ORG001003,North York Sikh Temple,ON,Faith-based,Original estimate,1081.0,540.0,Standard
+ORG001009,Madina Masjid,ON,Faith-based,Original estimate,2583.0,1052.0,Standard
+ORG000999,Ganesh Temple,ON,Faith-based,Original estimate,80.0,344.0,Standard
+ORG000013,North York Harvest Food Bank,ON,Food bank / food recovery,Original estimate,14655.0,6543.0,Standard
+ORG009858,Aamjiwnaang First Nation Chippewas of Sarnia,ON,Health care,Randomized,40.0,699.0,Standard
+ORG010365,Almonte General Hospital,ON,Health care,Randomized,54.0,320.0,Standard
+ORG009822,"3 c's Reintroduction Centre, the",ON,Health care,Randomized,10.0,377.0,Standard
+ORG000945,Children's Hospital of Eastern Ontario,ON,Health care,Original estimate,1077.0,780.0,Standard
+ORG006513,COMMUNITY ADDICTION SERVICES OF NIAGARA,ON,Registered charity,Randomized,256.0,599.0,Lower - organization type not in training data
+ORG002059,SURVIVOR-THRIVERS-BREAST CANCER SURVIVORS SOCIETY,ON,Registered charity,Randomized,33.0,599.0,Lower - organization type not in training data
+ORG005253,Peterborough Family Health Team,ON,Registered charity,Randomized,39.0,507.0,Lower - organization type not in training data
+ORG005033,HEADWATERS HEALTH CARE CENTRE,ON,Registered charity,Randomized,3.0,507.0,Lower - organization type not in training data
+ORG006033,ST. JOSEPH'S HOSPICE RESOURCE CENTRE OF SARNIA LAMBTON,ON,Registered charity,Randomized,101.0,240.0,Lower - organization type not in training data
+ORG003233,ALZHEIMER SOCIETY OF TIMMINS-PORCUPINE DISTRICT INC.,ON,Registered charity,Randomized,20.0,507.0,Lower - organization type not in training data
+ORG001491,JFL Foundation,ON,Registered charity,Randomized,12.0,507.0,Lower - organization type not in training data
+ORG002486,THE ST CATHARINES GENERAL HOSPITAL AUXILIARY,ON,Registered charity,Randomized,21.0,240.0,Lower - organization type not in training data
+ORG006863,BRAIN INJURY SERVICES OF NORTHERN ONTARIO,ON,Registered charity,Randomized,123.0,1166.0,Lower - organization type not in training data
+ORG003003,HAGER HULL MILLER SCHOLARSHIP FUND OF EAST YORK COLLEGIATE,ON,Registered charity,Randomized,53.0,599.0,Lower - organization type not in training data
+ORG003423,Projects for Educational Advancement Relief and Literacy,ON,Registered charity,Randomized,127.0,1302.0,Lower - organization type not in training data
+ORG006203,ACTION READ COMMUNITY LITERACY CENTRE OF GUELPH,ON,Registered charity,Randomized,316.0,507.0,Lower - organization type not in training data
+ORG006553,Artbarn School,ON,Registered charity,Randomized,90.0,668.0,Lower - organization type not in training data
+ORG005103,Stage Toronto Theatre Company,ON,Registered charity,Randomized,14.0,599.0,Lower - organization type not in training data
+ORG005843,LAUBACH LITERACY ONTARIO,ON,Registered charity,Randomized,8.0,1166.0,Lower - organization type not in training data
+ORG002574,SCHLEGEL-UW RESEARCH INSTITUTE FOR AGING FOUNDATION,ON,Registered charity,Randomized,12.0,507.0,Lower - organization type not in training data
+ORG002497,FAMILY COUNCIL SPRUCEDALE CARE CENTRE,ON,Registered charity,Randomized,50.0,599.0,Lower - organization type not in training data
+ORG007123,CANADIAN LAWYERS FOR INTERNATIONAL HUMAN RIGHTS / JURISTES CANADIENS POUR LE DROIT INTERNATIONAL DE LA PERSONNE,ON,Registered charity,Randomized,26.0,240.0,Lower - organization type not in training data
+ORG004003,THE FIELDS INSTITUTE FOR RESEARCH IN MATHEMATICAL SCIENCES,ON,Registered charity,Randomized,98.0,599.0,Lower - organization type not in training data
+ORG003083,L'ASSOCIATION DES JURISTES D'EXPRESSION FRANCAISE DE L'ONTARIO,ON,Registered charity,Randomized,31.0,507.0,Lower - organization type not in training data
+ORG003103,Napanee Acquired Brain Injury and Rehabilitation Home Foundation,ON,Registered charity,Randomized,4419.0,1166.0,Lower - organization type not in training data
+ORG005763,Fondation canadienne de développement économique et d'employabilité - Canadian Foundation for Economic Development and Employability,ON,Registered charity,Randomized,47.0,240.0,Lower - organization type not in training data
+ORG006363,ATN ACCESS FOR PERSONS WITH DISABILITIES INC.,ON,Registered charity,Randomized,33.0,240.0,Lower - organization type not in training data
+ORG003693,THE FRIENDS OF THE AVIARY,ON,Registered charity,Randomized,48.0,599.0,Lower - organization type not in training data
+ORG002739,CHOIRS ONTARIO/CHORALES ONTARIO,ON,Registered charity,Randomized,16.0,240.0,Lower - organization type not in training data
+ORG007033,I CARE INTERNATIONAL,ON,Registered charity,Randomized,1748.0,599.0,Lower - organization type not in training data
+ORG001582,Clarendon House Refugee Association,ON,Registered charity,Randomized,18.0,507.0,Lower - organization type not in training data
+ORG004393,Blessings to You Free Center,ON,Registered charity,Randomized,1545.0,507.0,Lower - organization type not in training data
+ORG002803,CHILDREN OF THE NATIONS (CANADA) INC.,ON,Registered charity,Randomized,76.0,567.0,Lower - organization type not in training data
+ORG003813,KERRY'S PLACE RESIDENTIAL SERVICES,ON,Registered charity,Randomized,10.0,240.0,Lower - organization type not in training data
+ORG003603,ABRIGO CENTRE,ON,Registered charity,Randomized,28.0,599.0,Lower - organization type not in training data
+ORG007023,THE SECRETS OF RADAR MUSEUM,ON,Registered charity,Randomized,256.0,599.0,Lower - organization type not in training data
+ORG006493,K-W SENIORS DAY PROGRAM INC.,ON,Registered charity,Randomized,7.0,599.0,Lower - organization type not in training data
+ORG002407,MELROSE CEMETERY BOARD,ON,Registered charity,Randomized,154.0,507.0,Lower - organization type not in training data
+ORG002541,L'AMICALE DU CENTRE COMMUNAUTAIRE FRANCOPHONE DE LA REGION DE DURHAM,ON,Registered charity,Randomized,75.0,599.0,Lower - organization type not in training data
+ORG001400,MARMORA HISTORICAL FOUNDATION INC.,ON,Registered charity,Randomized,41.0,1166.0,Lower - organization type not in training data
+ORG003753,FRIENDS OF RUSHING RIVER PROVINCIAL PARK,ON,Registered charity,Randomized,59.0,507.0,Lower - organization type not in training data
+ORG001673,HEADWATERS HEALTH CARE FOUNDATION,ON,Registered charity,Randomized,39.0,240.0,Lower - organization type not in training data
+ORG005443,COURTHILL FOUNDATION,ON,Registered charity,Randomized,117.0,507.0,Lower - organization type not in training data
+ORG003853,BLOOMINGDALE MENNONITE CHURCH,ON,Registered charity,Randomized,178.0,507.0,Lower - organization type not in training data
+ORG003363,CEASE-FIRE TABERNACLE,ON,Registered charity,Randomized,15.0,599.0,Lower - organization type not in training data
+ORG004553,NOOR-E-ISLAM SOCIETY OF CANADA,ON,Registered charity,Randomized,18.0,507.0,Lower - organization type not in training data
+ORG003703,CHASIEDAI GER,ON,Registered charity,Randomized,55.0,507.0,Lower - organization type not in training data
+ORG003613,THE SPIRITUAL ASSEMBLY OF THE BAHA'IS OF BROCKVILLE,ON,Registered charity,Randomized,6482.0,599.0,Lower - organization type not in training data
+ORG003553,LAO BUDDHIST ASSOCIATION OF OTTAWA - VALLEY,ON,Registered charity,Randomized,7.0,507.0,Lower - organization type not in training data
+ORG004453,SHIVA SHANKAR BHAWAN INC,ON,Registered charity,Randomized,24.0,240.0,Lower - organization type not in training data
+ORG003023,GURSIKH SANGAT HAMILTON-WENTWORTH,ON,Registered charity,Randomized,10.0,599.0,Lower - organization type not in training data
+ORG001322,BIBLE RESEARCH INTERNATIONAL,ON,Registered charity,Randomized,12.0,1166.0,Lower - organization type not in training data
+ORG006213,CHRISTIAN WITNESS MINISTRIES INC,ON,Registered charity,Randomized,25.0,240.0,Lower - organization type not in training data
+ORG001879,TRUST UNDER THE WILL OF GEORGE WILKINSON THE WILKINSON MINISTERIAL TRUST FUND,ON,Registered charity,Randomized,91.0,599.0,Lower - organization type not in training data
+ORG001028,Toronto District School Board,ON,Education,Original estimate,2321.0,1302.0,Standard
+ORG001138,545 Lake Shore Blvd W. Couples,ON,Shelter / housing,Original estimate,376.0,204.0,Standard
+ORG000109,65 Delhi Transitional Housing,ON,Shelter / housing,Original estimate,88.0,62.0,Standard
+ORG001024,Yonge Street Mission,ON,Community / social services,Original estimate,1053.0,1179.0,Standard
+ORG000971,Toronto Metropolitan University,ON,Education,Original estimate,3147.0,1366.0,Standard
+ORG000993,Seneca Polytechnic – Newnham Campus,ON,Education,Original estimate,1901.0,668.0,Standard
+ORG008454,�IC Nouvelle-Alliance,ON,Education,Randomized,554.0,668.0,Standard
+ORG007797,Acad�mie de la Tamise,ON,Education,Randomized,43.0,1302.0,Standard
+ORG001004,Shromani Sikh Society Gurudwara,ON,Faith-based,Original estimate,1982.0,1052.0,Standard
+ORG001010,Muslim Association of Canada,ON,Faith-based,Original estimate,1189.0,540.0,Standard
+ORG001000,Sridurga Hindu Temple,ON,Faith-based,Original estimate,3524.0,1052.0,Standard
+ORG009891,Aberdeen Health & Community Services,ON,Health care,Randomized,140.0,377.0,Standard
+ORG010989,Anson General Hospital,ON,Health care,Randomized,20.0,377.0,Standard
+ORG010144,AIDE AUX SENIORS DE SUDBURY EST/SUDBURY EAST SENIORS SUPPORT INC.,ON,Health care,Randomized,79.0,377.0,Standard
+ORG000946,Credit Valley Hospital,ON,Health care,Original estimate,1045.0,699.0,Standard
+ORG005083,CROSSROADS CENTRE INC.,ON,Registered charity,Randomized,136.0,507.0,Lower - organization type not in training data
+ORG004373,South Asian Autism Awareness Centre,ON,Registered charity,Randomized,80.0,507.0,Lower - organization type not in training data
+ORG006333,YOUTHDALE TREATMENT CENTRES,ON,Registered charity,Randomized,3.0,1302.0,Lower - organization type not in training data
+ORG004533,MCCORMICK CARE GROUP,ON,Registered charity,Randomized,42.0,240.0,Lower - organization type not in training data
+ORG004113,GRACE AND TRUTH RETIREMENT HOMES OF CANADA,ON,Registered charity,Randomized,46.0,507.0,Lower - organization type not in training data
+ORG003653,ALZHEIMER SOCIETY WATERLOO WELLINGTON,ON,Registered charity,Randomized,25.0,240.0,Lower - organization type not in training data
+ORG002823,Love & Action Foundation,ON,Registered charity,Randomized,23.0,240.0,Lower - organization type not in training data
+ORG001556,MINDEMOYA HOSPITAL AUXILIARY  INC.,ON,Registered charity,Randomized,16.0,507.0,Lower - organization type not in training data
+ORG006603,CANADIANS FOR CHILDREN AT HEALTH RISK,ON,Registered charity,Randomized,47.0,268.0,Lower - organization type not in training data
+ORG003093,NANCY CAMPBELL SCHOLARSHIP FOUNDATION,ON,Registered charity,Randomized,3.0,240.0,Lower - organization type not in training data
+ORG003563,TIMMINS LEARNING CENTRE INC.,ON,Registered charity,Randomized,113.0,240.0,Lower - organization type not in training data
+ORG005243,CANADIAN FEDERATION OF UNIVERSITY WOMEN  CAMBRIDGE,ON,Registered charity,Randomized,67.0,599.0,Lower - organization type not in training data
+ORG001711,AUTISM/PDD FAMILY ALLIANCE (ONTARIO),ON,Registered charity,Randomized,30.0,507.0,Lower - organization type not in training data
+ORG003073,La Fiducie Serge Larocque/The Serge Larocque Trust,ON,Registered charity,Randomized,44.0,507.0,Lower - organization type not in training data
+ORG003493,PATHWAYS SKILL DEVELOPMENT AND PLACEMENT CENTRE,ON,Registered charity,Randomized,14.0,1166.0,Lower - organization type not in training data
+ORG005953,BREAKING DOWN BARRIERS AN INDEPENDENT LIVING CENTRE INC.,ON,Registered charity,Randomized,80.0,599.0,Lower - organization type not in training data
+ORG007204,CREATESCAPE WATERLOO REGION,ON,Registered charity,Randomized,43.0,240.0,Lower - organization type not in training data
+ORG004463,The Shoebox Project for Shelters / Operation boite a chaussures pour refuges,ON,Registered charity,Randomized,45.0,180.0,Lower - organization type not in training data
+ORG004963,RECEPTION HOUSE - WATERLOO REGION INC.,ON,Registered charity,Randomized,8.0,599.0,Lower - organization type not in training data
+ORG002662,CHRISTIAN COMMUNITY CONCERN CENTRE (4C'S FOOD BANK),ON,Food bank / food recovery,Randomized,33.0,6543.0,Standard
+ORG005863,Possibilities House for Children Inc.,ON,Registered charity,Randomized,81.0,268.0,Lower - organization type not in training data
+ORG005623,March of Dimes Canada Non-Profit Housing Corporation,ON,Registered charity,Randomized,345.0,367.0,Lower - organization type not in training data
+ORG004663,AFFILIATED SERVICES FOR CHILDREN AND YOUTH INC.,ON,Registered charity,Randomized,46.0,567.0,Lower - organization type not in training data
+ORG005993,BAY CITY RAILWAY HISTORICAL FOUNDATION,ON,Registered charity,Randomized,27.0,507.0,Lower - organization type not in training data
+ORG002684,ORANGEVILLE & DISTRICT SENIOR CITIZENS CLUB,ON,Registered charity,Randomized,12.0,1166.0,Lower - organization type not in training data
+ORG003043,OAKWOOD CEMETERY BOARD,ON,Registered charity,Randomized,132.0,240.0,Lower - organization type not in training data
+ORG002095,The Wilton Community AssociationInc.,ON,Registered charity,Randomized,112.0,599.0,Lower - organization type not in training data
+ORG005643,ORILLIA HERITAGE CENTRE,ON,Registered charity,Randomized,45.0,240.0,Lower - organization type not in training data
+ORG004523,GREY COUNTY HISTORICAL SOCIETY,ON,Registered charity,Randomized,24.0,240.0,Lower - organization type not in training data
+ORG005003,HUMBER RIVER HEALTH FOUNDATION,ON,Registered charity,Randomized,15.0,599.0,Lower - organization type not in training data
+ORG002993,Cargojet Foundation,ON,Registered charity,Randomized,59.0,599.0,Lower - organization type not in training data
+ORG005123,Hope Mennonite Church Barwick  Ontario,ON,Registered charity,Randomized,80.0,599.0,Lower - organization type not in training data
+ORG004323,CHURCH OF THE LIVING LIGHT (WORD),ON,Registered charity,Randomized,36.0,240.0,Lower - organization type not in training data
+ORG003273,Richmond Hill Muslim Association (R.H.M.A.),ON,Registered charity,Randomized,749.0,1166.0,Lower - organization type not in training data
+ORG003283,THE SPIRITUAL ASSEMBLY OF THE BAHA'IS OF CAMBRIDGE,ON,Registered charity,Randomized,17.0,599.0,Lower - organization type not in training data
+ORG003913,SWAMI GANGA NANDJI BHURIWALE TEMPLE,ON,Registered charity,Randomized,12.0,507.0,Lower - organization type not in training data
+ORG006833,CONGREGATION MELECH YISRAEL OF TORONTO,ON,Registered charity,Randomized,97.0,507.0,Lower - organization type not in training data
+ORG007168,Deborah Ministries Love and Compassion,ON,Registered charity,Randomized,24.0,507.0,Lower - organization type not in training data
+ORG001867,TRUST UNDER WILL OF SARAH BRINTON LEONARD,ON,Registered charity,Randomized,27.0,599.0,Lower - organization type not in training data
+ORG001140,545 Lake Shore Blvd W. Men,ON,Shelter / housing,Original estimate,136.0,204.0,Standard
+ORG000057,Alex's Place,ON,Shelter / housing,Original estimate,35.0,62.0,Standard
+ORG000972,University of Ottawa,ON,Education,Original estimate,1163.0,1366.0,Standard
+ORG008463,�IC P�re-Philippe-Lamarche,ON,Education,Randomized,102.0,268.0,Standard
+ORG007809,Coll�ge fran�ais secondaire,ON,Education,Randomized,55.0,268.0,Standard
+ORG001005,Sikh Spiritual Centre,ON,Faith-based,Original estimate,80.0,162.0,Standard
+ORG001001,Vishnu Mandir,ON,Faith-based,Original estimate,80.0,1052.0,Standard
+ORG009902,Abi Possibilities,ON,Health care,Randomized,81.0,151.0,Standard
+ORG011077,Arnprior Regional Health � Arnprior & District Memorial Hospital,ON,Health care,Randomized,38.0,151.0,Standard
+ORG011172,AU CHATEAU,ON,Health care,Randomized,50.0,699.0,Standard
+ORG000947,Grand River Hospital,ON,Health care,Original estimate,300.0,377.0,Standard
+ORG006463,HALTON ALCOHOL DRUG AND GAMBLING ASSESSMENT PREVENTION AND TREATMENT SERVICES,ON,Registered charity,Randomized,54.0,240.0,Lower - organization type not in training data
+ORG004313,Alzheimer Society of Brant  Haldimand Norfolk  Hamilton Halton,ON,Registered charity,Randomized,117.0,507.0,Lower - organization type not in training data
+ORG005583,Central Lambton Family Health Team,ON,Registered charity,Randomized,150.0,599.0,Lower - organization type not in training data
+ORG006843,SOUTHLAKE HEALTH,ON,Registered charity,Randomized,80.0,599.0,Lower - organization type not in training data
+ORG006543,Madawaska Valley Hospice Palliative Care,ON,Registered charity,Randomized,52.0,1166.0,Lower - organization type not in training data
+ORG005703,BRAIN INJURY ASSOCIATION OF LONDON AND REGION,ON,Registered charity,Randomized,27.0,599.0,Lower - organization type not in training data
+ORG004583,MAKE IT RIGHT CHARITY,ON,Registered charity,Randomized,13.0,507.0,Lower - organization type not in training data
+ORG005683,HAMILTON HEALTH SCIENCES VOLUNTEER ASSOCIATION,ON,Registered charity,Randomized,40.0,507.0,Lower - organization type not in training data
+ORG006773,CANADIAN FEDERATION OF UNIVERSITY WOMEN SOUTHPORT SCHOLARSHIP FUND,ON,Registered charity,Randomized,79.0,1166.0,Lower - organization type not in training data
+ORG004563,ATIKOKAN LITERACY INCORPORATED,ON,Registered charity,Randomized,31.0,599.0,Lower - organization type not in training data
+ORG003263,CANADIAN FEDERATION OF UNIVERSITY WOMEN/STRATFORD SCHOLARSHIP FUND,ON,Registered charity,Randomized,22.0,599.0,Lower - organization type not in training data
+ORG002963,SEATS for Kids Coalition Corporation,ON,Registered charity,Randomized,31.0,599.0,Lower - organization type not in training data
+ORG006563,NATIONAL TURFGRASS RESEARCH FOUNDATION,ON,Registered charity,Randomized,91.0,599.0,Lower - organization type not in training data
+ORG006133,Carlington Community Health Centre / Centre de santé communautaire Carlington,ON,Registered charity,Randomized,502.0,599.0,Lower - organization type not in training data
+ORG003623,ETOBICOKE COMMUNITY CONCERT BAND,ON,Registered charity,Randomized,101.0,1166.0,Lower - organization type not in training data
+ORG003473,Community Christmas Toy and Food Hamper Program,ON,Registered charity,Randomized,142.0,1166.0,Lower - organization type not in training data
+ORG006153,ALGOMA SUBSTANCE ABUSE REHABILITATION CENTER,ON,Registered charity,Randomized,82.0,599.0,Lower - organization type not in training data
+ORG005053,WELCOME INN COMMUNITY CENTRE OF HAMILTON,ON,Registered charity,Randomized,85.0,599.0,Lower - organization type not in training data
+ORG001819,THE FRIENDS OF WINDMILL POINT/LES AMIS DU POINT AU MOULIN A VENT,ON,Registered charity,Randomized,80.0,507.0,Lower - organization type not in training data
+ORG003593,PAL-READING SERVICES INCORPORATED,ON,Registered charity,Randomized,2982.0,1166.0,Lower - organization type not in training data
+ORG002853,LivWise Foundation,ON,Registered charity,Randomized,11.0,507.0,Lower - organization type not in training data
+ORG004683,Friends of the Guelph Public Library,ON,Registered charity,Randomized,25.0,240.0,Lower - organization type not in training data
+ORG002191,Christ Agape Fellowship International,ON,Registered charity,Randomized,78.0,599.0,Lower - organization type not in training data
+ORG005933,Al Rayan Islamic Centre,ON,Registered charity,Randomized,1125.0,1166.0,Lower - organization type not in training data
+ORG003173,THE SPIRITUAL ASSEMBLY OF THE BAHA'IS OF GREATER SUDBURY,ON,Registered charity,Randomized,90.0,599.0,Lower - organization type not in training data
+ORG006383,GOSPEL TEXT PUBLISHERS,ON,Registered charity,Randomized,19.0,507.0,Lower - organization type not in training data
+ORG002275,HOLY TRINITY MEN'S CLUB,ON,Registered charity,Randomized,57.0,599.0,Lower - organization type not in training data
+ORG001136,545 Lake Shore Blvd W. Women,ON,Shelter / housing,Original estimate,244.0,204.0,Standard
+ORG000286,Anduhyaun - Nekenaan Second Stage Housing,ON,Shelter / housing,Original estimate,72.0,62.0,Standard
+ORG000973,University of Toronto,ON,Education,Original estimate,1545.0,594.0,Standard
+ORG008472,�IC Renaissance,ON,Education,Randomized,54.0,567.0,Standard
+ORG007821,Coll�ge fran�ais �l�mentaire,ON,Education,Randomized,101.0,567.0,Standard
+ORG009935,Aboriginal Community Based Non-Residential Mental Health Services (Css),ON,Health care,Randomized,13.0,699.0,Standard
+ORG011151,Atikokan General Hospital,ON,Health care,Randomized,13.0,699.0,Standard
+ORG009869,Abbeylawn Manor Retirement Home,ON,Health care,Randomized,187.0,320.0,Standard
+ORG000948,Health Sciences North,ON,Health care,Original estimate,80.0,699.0,Standard
+ORG005013,SERENITY HOUSE INC.,ON,Registered charity,Randomized,15.0,1166.0,Lower - organization type not in training data
+ORG004203,Ovarian Cancer Canada/Cancer de l'Ovaire Canada,ON,Registered charity,Randomized,17.0,240.0,Lower - organization type not in training data
+ORG004293,Centre de sante communautaire de Subdury-Est,ON,Registered charity,Randomized,80.0,507.0,Lower - organization type not in training data
+ORG006063,GLENGARRY MEMORIAL HOSPITAL,ON,Registered charity,Randomized,40.0,240.0,Lower - organization type not in training data
+ORG005293,Oak Ridges Hospice of Durham Ltd.,ON,Registered charity,Randomized,13.0,507.0,Lower - organization type not in training data
+ORG005833,BULIMIA ANOREXIA NERVOSA ASSOCIATION-CAN-AM,ON,Registered charity,Randomized,43.0,240.0,Lower - organization type not in training data
+ORG002239,SGVP GURUKUL CANADA,ON,Registered charity,Randomized,18.0,507.0,Lower - organization type not in training data
+ORG002923,LONDON HEALTH SCIENCES CENTRE AUXILIARY,ON,Registered charity,Randomized,12.0,240.0,Lower - organization type not in training data
+ORG003393,Canadian Agri-Business Education Foundation  Inc.,ON,Registered charity,Randomized,79.0,268.0,Lower - organization type not in training data
+ORG002933,Literacy Society Of South Muskoka,ON,Registered charity,Randomized,47.0,240.0,Lower - organization type not in training data
+ORG005233,CHILDREN'S INTERNATIONAL LEARNING CENTRE (HAMILTON),ON,Registered charity,Randomized,16.0,1302.0,Lower - organization type not in training data
+ORG002071,TRUST UNDER THE WILL OF STEPHEN AYTON,ON,Registered charity,Randomized,22.0,1166.0,Lower - organization type not in training data
+ORG007159,Collaborative Justice Program:Restorative Justice Ottawa,ON,Registered charity,Randomized,8.0,599.0,Lower - organization type not in training data
+ORG002323,Encore Symphonic Concert Band,ON,Registered charity,Randomized,40.0,507.0,Lower - organization type not in training data
+ORG002607,Friends of Ile a Vache Haiti Inc.,ON,Registered charity,Randomized,13.0,599.0,Lower - organization type not in training data
+ORG005813,ALPHA COURT NON-PROFIT HOUSING CORPORATION,ON,Registered charity,Randomized,20.0,367.0,Lower - organization type not in training data
+ORG006403,BLENHEIM AND COMMUNITY SENIOR CITIZENS GROUP,ON,Registered charity,Randomized,22.0,507.0,Lower - organization type not in training data
+ORG006373,WATERLOO REGION NATURE INC.,ON,Registered charity,Randomized,45.0,240.0,Lower - organization type not in training data
+ORG006803,THE BOX 43 ASSOCIATION,ON,Registered charity,Randomized,35.0,599.0,Lower - organization type not in training data
+ORG006743,NORTH YORK GENERAL HOSPITAL FOUNDATION,ON,Registered charity,Randomized,9.0,1166.0,Lower - organization type not in training data
+ORG005133,GRAHAM MUNRO CHARITABLE FOUNDATION,ON,Registered charity,Randomized,50.0,507.0,Lower - organization type not in training data
+ORG003953,City of Refuge Apostolic Church,ON,Registered charity,Randomized,147.0,1166.0,Lower - organization type not in training data
+ORG006233,THE SPIRITUAL ASSEMBLY OF THE BAHA'IS OF GUELPH,ON,Registered charity,Randomized,69.0,507.0,Lower - organization type not in training data
+ORG001723,PONTIFICIAL ASSOCIATION OF THE HOLY CHILDHOOD OF CANADA,ON,Registered charity,Randomized,41.0,668.0,Lower - organization type not in training data
